@@ -115,3 +115,12 @@ def test_manager_can_open_pending_trip_but_other_employee_cannot(client):
     assert trip["requires_approval"] and trip["requester"]["sub"] == "emp-anna"
     assert client.get("/api/travel/trip_0000000000000000", headers=mgr).status_code == 404
     assert client.get("/api/travel/../../etc", headers=mgr).status_code == 404
+
+
+def test_dev_login_only_in_dev_or_demo_mode():
+    from core.config import Settings
+
+    assert Settings(app_env="development").dev_login_allowed
+    assert not Settings(app_env="production", jwt_secret="x" * 40).dev_login_allowed
+    assert Settings(app_env="production", jwt_secret="x" * 40, demo_mode=True).dev_login_allowed
+    assert not Settings(app_env="production", jwt_secret="x" * 40, demo_mode=True, enable_dev_login=False).dev_login_allowed

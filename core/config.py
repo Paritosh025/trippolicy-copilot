@@ -64,6 +64,8 @@ class Settings(BaseSettings):
     jwt_secret: str = ""
     jwt_ttl_minutes: int = 480
     enable_dev_login: bool = True
+    # Demo deployments (e.g. a private Hugging Face Space) run in production mode but keep the role switcher.
+    demo_mode: bool = False
     rate_limit_per_minute: int = 20
     max_upload_mb: int = 10
     max_audio_mb: int = 10
@@ -81,6 +83,10 @@ class Settings(BaseSettings):
     @property
     def is_dev(self) -> bool:
         return self.app_env in ("development", "test")
+
+    @property
+    def dev_login_allowed(self) -> bool:
+        return self.enable_dev_login and (self.is_dev or self.demo_mode)
 
     def readiness(self) -> dict[str, bool]:
         return {

@@ -11,7 +11,8 @@ TextCrossEncoder('Xenova/ms-marco-MiniLM-L-6-v2', cache_dir='/models')"
 FROM python:3.12.11-slim-bookworm
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PATH="/opt/venv/bin:$PATH" \
     MODEL_CACHE_DIR=/models HF_HUB_OFFLINE=1 APP_ENV=production
-RUN useradd --create-home --uid 10001 app
+# uid 1000: Hugging Face Spaces run containers as this uid
+RUN useradd --create-home --uid 1000 app
 WORKDIR /app
 COPY --from=builder /opt/venv /opt/venv
 COPY --from=builder --chown=app:app /models /models

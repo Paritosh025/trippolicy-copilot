@@ -121,7 +121,7 @@ class DevLogin(BaseModel):
 @app.get("/", response_class=HTMLResponse)
 async def home(request: Request):
     return templates.TemplateResponse(request=request, name="index.html",
-                                      context={"dev_login": settings.is_dev and settings.enable_dev_login})
+                                      context={"dev_login": settings.dev_login_allowed})
 
 
 @app.get("/health")
@@ -143,7 +143,7 @@ async def ready():
 
 @app.post("/api/auth/dev-login")
 async def dev_login(body: DevLogin):
-    if not (settings.is_dev and settings.enable_dev_login):
+    if not settings.dev_login_allowed:
         raise HTTPException(404)
     user = DEMO_USERS[body.role]
     return {"token": issue_token(user), "user": user}
