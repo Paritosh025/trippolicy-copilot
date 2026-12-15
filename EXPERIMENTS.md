@@ -245,6 +245,27 @@ user's original question. Test: `tests/test_rag.py::test_high_score_after_rewrit
 - p95 rose because more retries now go through the judge and on to web search.
 - Files: `eval/results/answer_eval_v1_before_fix.json`, `eval/results/answer_eval.json`.
 
+## E13 · Re-run with fresh keys (2026-12-15): does it reproduce?
+Same code and data, new API keys, run once more without any tuning.
+
+| Live | Saved run | Re-run 2026-12-15 |
+|---|---|---|
+| Violation recall (7 violating trips) | 1.00 (7/7) | **1.00 (7/7)** |
+| Verdict accuracy (10 trips) | 1.00 | 0.90 |
+| False violations on clean trips | 0 / 3 | 1 / 3 |
+| Time to approval, p50 / p95 | 20.5 / 23.9 s | 21.4 / 27.1 s |
+| Cost per trip | $0.0059 | $0.0058 |
+| Policy Q&A: off-topic kept off the policy path | 1.0 | **1.0** |
+| Policy Q&A: in-scope answers citing an expected clause | 0.957 | 0.979 |
+| Policy Q&A: unsupported citations | 0.0 | **0.0** |
+
+- **Robust:** recall, off-topic refusal, zero unsupported citations, latency and cost all reproduced.
+- **Not robust:** the clean trip s01 (Dortmund → London by air, ~500 km) was flagged under TP §3.1 / §11.1. The policy
+  itself is ambiguous there: §3.1 allows flying when rail takes over 4 hours (it does), while §11.1 says journeys under
+  600 km *should* go by rail. The LLM judgement flips between runs (v3a flagged it too). A deterministic distance /
+  rail-time rule would remove the wobble; until then "0 false alarms" is not claimed.
+- Files: `eval/results/e2e_eval_recheck_2026-12-15.json`, `eval/results/answer_eval_recheck_2026-12-15.json`.
+
 ## Live results
 
 | Run | Command | Result |

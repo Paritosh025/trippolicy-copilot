@@ -91,7 +91,7 @@ The decision log with what was tried and rejected is in [EXPERIMENTS.md](EXPERIM
 | Same reranker, PyTorch vs ONNX Runtime (E3, separate benchmark run) | 390 ms p50, 13.6 s load | **268 ms** p50, 1.1 s load, identical scores |
 | **Live** trip plan, time to approval (10 scenarios, real APIs) | 42.4 s p50, $0.0088 | **20.5 s** p50 (−52 %), **$0.0059** (−33 %) |
 | **Live** final plan after manager approval | 16.4 s | **0.01 s** (approved draft reused, no LLM rewrite) |
-| **Live** compliance check, 10 scenarios (7 with violations) | recall 0.29, accuracy 0.80 | **recall 1.0, accuracy 1.0**, 0 false violations (rule checks in code + core clauses) |
+| **Live** compliance check, 10 scenarios (7 with violations) | recall 0.29, accuracy 0.80 | **recall 1.0 (7/7)**, accuracy 1.0; a re-run on 2026-12-15 gave recall 7/7 again, accuracy 0.9 (one borderline clean trip flagged) |
 | **Live** policy Q&A, 67 questions: off-topic questions kept off the policy path | 0.45 (rewrite bypassed the judge) | **1.0**, 0 answers citing an unretrieved clause; in-scope correct citation 0.957 |
 
 Live numbers (answer quality, end-to-end compliance accuracy, cost per trip) need an OpenAI key; run the commands
