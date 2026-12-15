@@ -8,6 +8,10 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688?logo=fastapi&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-3%20servers-6E56CF)
 
+> **Live deployment:** running on AWS EC2 (eu-north-1) next to NeedToKnow, deployed automatically by GitHub Actions
+> (tests → image to Amazon ECR → EC2) on every push to `main`. The server is IP-restricted and started on demand,
+> so there is no public URL; a live walkthrough is available on request.
+
 ## The problem
 
 In a mid-sized company, business trips are planned in one tool, checked against a 20-page travel policy by hand, and
@@ -160,7 +164,13 @@ Live (needs keys, a few cents each):
 `Dockerfile` builds a slim, non-root image with the ONNX models baked in (no download at start-up) and a health
 check. CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) lints, tests, enforces the guardrail gate
 (block rate ≥ 0.9, zero false positives), scans for secrets and smoke-tests the container.
-Set `APP_ENV=production`, `JWT_SECRET` and `DATABASE_URL` in the target environment; the dev login is disabled there.
+Set `APP_ENV=production`, `JWT_SECRET` and `DATABASE_URL` in the target environment; the dev login is disabled there
+unless `DEMO_MODE=true` (used for the private demo, so the role switcher keeps working).
+
+On every push to `main`, after those checks pass, CI pushes the image to **Amazon ECR** using a CI user that can
+push to this one repository only. A self-hosted runner on the **EC2** host then pulls it with the instance role
+(no AWS keys on the server), replaces the container on port 8001 and waits for `/health` and `/ready`. Runtime
+settings live in `/opt/trippolicy/.env` on the host; audit data sits on a Docker volume so it survives redeploys.
 
 ## Known limitations
 
@@ -169,8 +179,8 @@ Set `APP_ENV=production`, `JWT_SECRET` and `DATABASE_URL` in the target environm
   general accuracy.
 - The audit trail is a local SQLite file and the rate limiter is in-process, so both assume one server instance.
   Workflow state (checkpoints) already lives in Postgres; moving the audit log there is the next step for scaling out.
-- The Docker image is built and smoke-tested in CI, but it has not been deployed to a hosting provider yet. The ONNX
-  models need about 150 MB of memory, which may not fit 512 MB free tiers.
+- The demo runs on one small EC2 host (t3.small, shared with NeedToKnow) with plain HTTP, restricted to one IP.
+  A public deployment would add HTTPS (needed for the browser microphone) and a load balancer.
 - Web research depends on Tavily and AviationStack free tiers; flight data is indicative, not bookable fares.
 
 ## Project layout
