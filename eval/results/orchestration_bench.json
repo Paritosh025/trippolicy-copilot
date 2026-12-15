@@ -1,0 +1,15 @@
+{
+  "simulated_llm_ms": 1200,
+  "simulated_tool_ms": 800,
+  "runs": 3,
+  "sequential": {
+    "mean_s": 9.66,
+    "llm_calls_to_approval": 6
+  },
+  "parallel": {
+    "mean_s": 5.63,
+    "llm_calls_to_approval": 6
+  },
+  "speedup_x": 1.72,
+  "latency_reduction_pct": 41.7
+}

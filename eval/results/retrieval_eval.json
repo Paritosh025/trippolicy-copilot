@@ -1,0 +1,127 @@
+{
+  "k": 4,
+  "n_questions": 67,
+  "n_in_scope": 47,
+  "results": [
+    {
+      "chunking": "fixed-900/120 (IT-Support original)",
+      "embedder": "hash (bag-of-words baseline)",
+      "reranker": "none",
+      "hit@1": 0.34,
+      "hit@4": 0.723,
+      "mrr": 0.48,
+      "p50_ms": 0.3,
+      "p95_ms": 0.5
+    },
+    {
+      "chunking": "fixed-900/120 (IT-Support original)",
+      "embedder": "hash (bag-of-words baseline)",
+      "reranker": "lexical BM25",
+      "hit@1": 0.66,
+      "hit@4": 0.83,
+      "mrr": 0.73,
+      "p50_ms": 1.6,
+      "p95_ms": 2.1
+    },
+    {
+      "chunking": "fixed-900/120 (IT-Support original)",
+      "embedder": "hash (bag-of-words baseline)",
+      "reranker": "cross-encoder MiniLM (ONNX)",
+      "hit@1": 0.787,
+      "hit@4": 0.851,
+      "mrr": 0.816,
+      "p50_ms": 1040.9,
+      "p95_ms": 1686.6
+    },
+    {
+      "chunking": "fixed-900/120 (IT-Support original)",
+      "embedder": "local bge-small (ONNX)",
+      "reranker": "none",
+      "hit@1": 0.766,
+      "hit@4": 0.957,
+      "mrr": 0.842,
+      "p50_ms": 57.5,
+      "p95_ms": 126.5
+    },
+    {
+      "chunking": "fixed-900/120 (IT-Support original)",
+      "embedder": "local bge-small (ONNX)",
+      "reranker": "lexical BM25",
+      "hit@1": 0.66,
+      "hit@4": 0.979,
+      "mrr": 0.793,
+      "p50_ms": 54.9,
+      "p95_ms": 66.3
+    },
+    {
+      "chunking": "fixed-900/120 (IT-Support original)",
+      "embedder": "local bge-small (ONNX)",
+      "reranker": "cross-encoder MiniLM (ONNX)",
+      "hit@1": 0.851,
+      "hit@4": 0.979,
+      "mrr": 0.902,
+      "p50_ms": 984.9,
+      "p95_ms": 1309.3
+    },
+    {
+      "chunking": "clause-aware + header path",
+      "embedder": "hash (bag-of-words baseline)",
+      "reranker": "none",
+      "hit@1": 0.319,
+      "hit@4": 0.596,
+      "mrr": 0.44,
+      "p50_ms": 0.2,
+      "p95_ms": 0.5
+    },
+    {
+      "chunking": "clause-aware + header path",
+      "embedder": "hash (bag-of-words baseline)",
+      "reranker": "lexical BM25",
+      "hit@1": 0.574,
+      "hit@4": 0.681,
+      "mrr": 0.624,
+      "p50_ms": 1.1,
+      "p95_ms": 1.4
+    },
+    {
+      "chunking": "clause-aware + header path",
+      "embedder": "hash (bag-of-words baseline)",
+      "reranker": "cross-encoder MiniLM (ONNX)",
+      "hit@1": 0.723,
+      "hit@4": 0.723,
+      "mrr": 0.723,
+      "p50_ms": 429.1,
+      "p95_ms": 604.2
+    },
+    {
+      "chunking": "clause-aware + header path",
+      "embedder": "local bge-small (ONNX)",
+      "reranker": "none",
+      "hit@1": 0.851,
+      "hit@4": 0.979,
+      "mrr": 0.906,
+      "p50_ms": 59.5,
+      "p95_ms": 75.8
+    },
+    {
+      "chunking": "clause-aware + header path",
+      "embedder": "local bge-small (ONNX)",
+      "reranker": "lexical BM25",
+      "hit@1": 0.638,
+      "hit@4": 0.957,
+      "mrr": 0.778,
+      "p50_ms": 60.1,
+      "p95_ms": 105.8
+    },
+    {
+      "chunking": "clause-aware + header path",
+      "embedder": "local bge-small (ONNX)",
+      "reranker": "cross-encoder MiniLM (ONNX)",
+      "hit@1": 0.957,
+      "hit@4": 0.979,
+      "mrr": 0.968,
+      "p50_ms": 505.5,
+      "p95_ms": 749.7
+    }
+  ]
+}

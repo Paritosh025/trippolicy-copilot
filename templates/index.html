@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripPolicy Copilot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-dev-login="{{ 'true' if dev_login else 'false' }}">
+    <div class="page-bg">
+        <div class="gradient-circle circle-1"></div>
+        <div class="gradient-circle circle-2"></div>
+        <div class="gradient-circle circle-3"></div>
+    </div>
+
+    <header class="topbar">
+        <div class="brand">✈️ TripPolicy Copilot</div>
+        <nav class="tabs">
+            <button class="tab active" data-tab="plan">Plan &amp; Ask</button>
+            <button class="tab" data-tab="approvals" data-roles="manager,admin">Approvals</button>
+            <button class="tab" data-tab="audit" data-roles="manager,admin">Audit &amp; Metrics</button>
+            <button class="tab" data-tab="policies">Policies</button>
+        </nav>
+        <div class="user-box">
+            <select id="roleSelect" class="role-select" title="Demo login (development only)">
+                <option value="employee">Employee · Anna</option>
+                <option value="manager">Manager · Markus</option>
+                <option value="admin">Admin · Sara</option>
+            </select>
+            <span id="userBadge" class="user-badge">signed out</span>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <section id="tab-plan" class="tab-panel">
+            <section class="hero-section">
+                <div class="badge">LangGraph supervisor · parallel agents · corrective RAG · MCP · manager / admin approval</div>
+                <h1>Policy-compliant business travel, planned in one request</h1>
+                <p>Agents research flights, hotels and weather in parallel, check the plan against the company travel
+                    policy with cited clauses, and route it to a manager for approval.</p>
+            </section>
+
+            <section class="planner-card">
+                <div class="input-area">
+                    <textarea id="userInput" maxlength="4000"
+                        placeholder="Plan a 4-night customer visit from Dortmund to Tokyo in March, business class, budget 4,000 EUR"></textarea>
+                    <div class="input-actions">
+                        <button id="micBtn" class="icon-btn" title="Speak your request">🎙️</button>
+                        <button id="sendBtn">
+                            <span id="btnText">Send</span>
+                            <span id="btnLoader" class="loader hidden"></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="quick-prompts">
+                    <button data-prompt="Plan a 4-night customer visit from Dortmund to Tokyo in March. I want business class and a hotel near Shinagawa, budget 4,000 EUR.">Tokyo trip (policy issues)</button>
+                    <button data-prompt="Plan a 3-night trade fair trip from Dortmund to Munich next month, hotel near the Messe.">Munich trade fair</button>
+                    <button data-prompt="My flight to Singapore is about 12 hours. Am I allowed to book business class?">Policy: business class?</button>
+                    <button data-prompt="What is the maximum hotel rate per night in Zurich?">Policy: Zurich hotel cap</button>
+                </div>
+            </section>
+
+            <section id="livePanel" class="live-panel hidden">
+                <h3>Live execution</h3>
+                <div id="timeline" class="timeline"></div>
+                <div id="ragSteps" class="rag-steps"></div>
+                <div id="streamBox" class="stream-box hidden"></div>
+            </section>
+
+            <section id="resultSection" class="result-section hidden">
+                <div id="supervisorPanel" class="supervisor-panel">
+                    <div class="supervisor-header">
+                        <h2><span class="supervisor-icon">🧭</span> Supervisor</h2>
+                        <span id="guardrailStatus" class="guardrail-status guardrail-passed">✓ GUARDRAIL PASSED</span>
+                    </div>
+                    <p id="supervisorText" class="muted"></p>
+                    <div id="agentList" class="agent-list"></div>
+                </div>
+
+                <div id="compliancePanel" class="compliance-panel hidden">
+                    <div class="supervisor-header">
+                        <h2>📋 Policy compliance</h2>
+                        <span id="complianceBadge" class="status-tag"></span>
+                    </div>
+                    <table class="checks"><thead><tr><th>Rule</th><th>Status</th><th>Detail</th><th>Clauses</th></tr></thead>
+                        <tbody id="complianceRows"></tbody></table>
+                    <p id="approvalsRequired" class="muted"></p>
+                </div>
+
+                <div class="result-header">
+                    <div>
+                        <h2 id="resultTitle">Result</h2>
+                        <p id="threadInfo" class="muted"></p>
+                    </div>
+                    <div class="result-actions">
+                        <button id="listenBtn" class="copy-btn">🔊 Listen</button>
+                        <button id="copyBtn" class="copy-btn">Copy</button>
+                        <button id="pdfBtn" class="download-btn">Download PDF</button>
+                    </div>
+                </div>
+
+                <div id="pdfContent" class="pdf-content">
+                    <div id="resultBox" class="result-box"></div>
+                </div>
+
+                <div id="sources" class="sources hidden"></div>
+                <div id="runStats" class="run-stats"></div>
+
+                <div id="approvalPanel" class="approval-panel hidden">
+                    <h3>Manager / Admin approval</h3>
+                    <p id="approvalRequest"></p>
+                    <div id="approvalControls">
+                        <textarea id="approvalFeedback" class="approval-feedback" maxlength="2000"
+                            placeholder="Justification for exceptions, or what should change..."></textarea>
+                        <div class="approval-actions">
+                            <button id="approveBtn" class="approve-btn">Approve</button>
+                            <button id="reviseBtn" class="revise-btn">Request revision</button>
+                        </div>
+                    </div>
+                    <p id="approvalWaiting" class="muted hidden">Waiting for a manager. In this demo, switch the role
+                        selector to <b>Manager</b> to review it.</p>
+                </div>
+            </section>
+        </section>
+
+        <section id="tab-approvals" class="tab-panel hidden">
+            <div class="planner-card">
+                <h2>Pending approvals</h2>
+                <table class="checks"><thead><tr><th>Requested</th><th>By</th><th>Request</th><th>Compliance</th><th></th></tr></thead>
+                    <tbody id="pendingRows"></tbody></table>
+            </div>
+        </section>
+
+        <section id="tab-audit" class="tab-panel hidden">
+            <div class="planner-card">
+                <h2>Service metrics</h2>
+                <div id="metricTiles" class="tiles"></div>
+                <h3>Per-node latency</h3>
+                <table class="checks"><thead><tr><th>Node</th><th>Runs</th><th>p50 ms</th><th>p95 ms</th></tr></thead>
+                    <tbody id="nodeRows"></tbody></table>
+                <h3>Recent runs</h3>
+                <table class="checks"><thead><tr><th>Time</th><th>User</th><th>Status</th><th>Compliance</th><th>LLM calls</th><th>Cost $</th><th>Wall ms</th></tr></thead>
+                    <tbody id="runRows"></tbody></table>
+                <pre id="runDetail" class="run-detail hidden"></pre>
+            </div>
+        </section>
+
+        <section id="tab-policies" class="tab-panel hidden">
+            <div class="planner-card">
+                <h2>Indexed policy documents</h2>
+                <p id="indexInfo" class="muted"></p>
+                <ul id="docList" class="doc-list"></ul>
+                <div id="uploadBox" class="upload-box hidden">
+                    <h3>Upload a policy document (admin)</h3>
+                    <input type="file" id="policyFile" accept=".md,.txt,.pdf">
+                    <button id="uploadBtn" class="approve-btn">Ingest</button>
+                    <p id="uploadResult" class="muted"></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="errorBox" class="error-box hidden"></section>
+    </main>
+
+    <footer>FastAPI · LangGraph · OpenAI · MCP (Tavily, OpenWeather, AviationStack) · ONNX reranker · PostgreSQL/SQLite</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>

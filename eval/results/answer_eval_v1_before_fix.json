@@ -1,0 +1,1038 @@
+{
+  "summary": {
+    "questions": 67,
+    "in_scope_answered_from_policy": 1.0,
+    "in_scope_correct_citation": 0.979,
+    "answers_with_unsupported_citation": 0.0,
+    "out_of_scope_not_answered_from_policy": 0.45,
+    "grade_methods": {
+      "llm_judge": 34,
+      "heuristic_accept": 32,
+      "heuristic_reject": 1
+    },
+    "avg_rewrites": 0.49,
+    "latency_ms": {
+      "p50": 3498.5,
+      "p95": 14322.9
+    }
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a73.2"
+      ],
+      "expected": [
+        "TP \u00a73.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 8200.7
+    },
+    {
+      "id": "q02",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a73.2"
+      ],
+      "expected": [
+        "TP \u00a73.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 5792.4
+    },
+    {
+      "id": "q03",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a73.2"
+      ],
+      "expected": [
+        "TP \u00a73.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4219.6
+    },
+    {
+      "id": "q04",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a71.1",
+        "TP \u00a75.2"
+      ],
+      "expected": [
+        "PDHR \u00a71.1",
+        "TP \u00a75.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4149.7
+    },
+    {
+      "id": "q05",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a71.2",
+        "PDHR \u00a71.4",
+        "TP \u00a75.2"
+      ],
+      "expected": [
+        "PDHR \u00a71.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4189.8
+    },
+    {
+      "id": "q06",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a71.3",
+        "TP \u00a75.2"
+      ],
+      "expected": [
+        "PDHR \u00a71.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2139.3
+    },
+    {
+      "id": "q07",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a71.2",
+        "TP \u00a75.2"
+      ],
+      "expected": [
+        "PDHR \u00a71.4",
+        "TP \u00a75.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 9447.1
+    },
+    {
+      "id": "q08",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a71.2",
+        "TP \u00a75.3"
+      ],
+      "expected": [
+        "TP \u00a75.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 5306.7
+    },
+    {
+      "id": "q09",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [
+        "TP \u00a75.4"
+      ],
+      "expected": [
+        "TP \u00a75.4"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4218.0
+    },
+    {
+      "id": "q10",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a77.1"
+      ],
+      "expected": [
+        "TP \u00a77.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2180.9
+    },
+    {
+      "id": "q11",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a72.3"
+      ],
+      "expected": [
+        "PDHR \u00a72.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3735.5
+    },
+    {
+      "id": "q12",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [
+        "PDHR \u00a71.4",
+        "TP \u00a75.2"
+      ],
+      "expected": [
+        "PDHR \u00a72.4",
+        "TP \u00a77.2"
+      ],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 5175.6
+    },
+    {
+      "id": "q13",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a77.3"
+      ],
+      "expected": [
+        "TP \u00a77.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3132.4
+    },
+    {
+      "id": "q14",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a77.4"
+      ],
+      "expected": [
+        "TP \u00a77.4"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3774.9
+    },
+    {
+      "id": "q15",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a77.4"
+      ],
+      "expected": [
+        "TP \u00a77.4"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3609.7
+    },
+    {
+      "id": "q16",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a72.2"
+      ],
+      "expected": [
+        "TP \u00a72.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1679.8
+    },
+    {
+      "id": "q17",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a72.1"
+      ],
+      "expected": [
+        "TP \u00a72.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4043.1
+    },
+    {
+      "id": "q18",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a72.3"
+      ],
+      "expected": [
+        "TP \u00a72.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4717.5
+    },
+    {
+      "id": "q19",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a711.1",
+        "TP \u00a73.1"
+      ],
+      "expected": [
+        "TP \u00a73.1",
+        "TP \u00a711.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3881.0
+    },
+    {
+      "id": "q20",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a74.1"
+      ],
+      "expected": [
+        "TP \u00a74.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1885.9
+    },
+    {
+      "id": "q21",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a74.2"
+      ],
+      "expected": [
+        "TP \u00a74.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1771.6
+    },
+    {
+      "id": "q22",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a78.1"
+      ],
+      "expected": [
+        "TP \u00a78.1",
+        "AM \u00a71.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2424.8
+    },
+    {
+      "id": "q23",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "AM \u00a71.1",
+        "TP \u00a78.1",
+        "TP \u00a78.2"
+      ],
+      "expected": [
+        "TP \u00a78.2",
+        "AM \u00a71.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2639.8
+    },
+    {
+      "id": "q24",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a78.3"
+      ],
+      "expected": [
+        "TP \u00a78.3",
+        "AM \u00a72.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2092.9
+    },
+    {
+      "id": "q25",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a78.4"
+      ],
+      "expected": [
+        "TP \u00a78.4"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 5231.6
+    },
+    {
+      "id": "q26",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "AM \u00a71.3"
+      ],
+      "expected": [
+        "AM \u00a71.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1567.0
+    },
+    {
+      "id": "q27",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "AM \u00a72.2"
+      ],
+      "expected": [
+        "AM \u00a72.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1587.0
+    },
+    {
+      "id": "q28",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a79.2"
+      ],
+      "expected": [
+        "TP \u00a79.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2705.7
+    },
+    {
+      "id": "q29",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "AM \u00a71.1",
+        "TP \u00a79.2"
+      ],
+      "expected": [
+        "TP \u00a79.2",
+        "AM \u00a71.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2540.3
+    },
+    {
+      "id": "q30",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a79.1"
+      ],
+      "expected": [
+        "TP \u00a79.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1721.0
+    },
+    {
+      "id": "q31",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a79.4"
+      ],
+      "expected": [
+        "TP \u00a79.4"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1411.7
+    },
+    {
+      "id": "q32",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a710.1"
+      ],
+      "expected": [
+        "TP \u00a710.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1570.0
+    },
+    {
+      "id": "q33",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a710.2"
+      ],
+      "expected": [
+        "TP \u00a710.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2096.5
+    },
+    {
+      "id": "q34",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a710.3"
+      ],
+      "expected": [
+        "TP \u00a710.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3144.9
+    },
+    {
+      "id": "q35",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a712.1"
+      ],
+      "expected": [
+        "TP \u00a712.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1574.6
+    },
+    {
+      "id": "q36",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a712.2"
+      ],
+      "expected": [
+        "TP \u00a712.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1572.4
+    },
+    {
+      "id": "q37",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 1,
+      "cited": [
+        "TP \u00a712.3",
+        "TP \u00a78.3",
+        "TP \u00a78.4"
+      ],
+      "expected": [
+        "TP \u00a712.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 6859.5
+    },
+    {
+      "id": "q38",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a76.1"
+      ],
+      "expected": [
+        "TP \u00a76.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3100.9
+    },
+    {
+      "id": "q39",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a72.1",
+        "TP \u00a76.2"
+      ],
+      "expected": [
+        "TP \u00a76.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4727.1
+    },
+    {
+      "id": "q40",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a76.3"
+      ],
+      "expected": [
+        "TP \u00a76.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 4237.5
+    },
+    {
+      "id": "q41",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a73.1"
+      ],
+      "expected": [
+        "PDHR \u00a73.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3467.5
+    },
+    {
+      "id": "q42",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "PDHR \u00a73.2"
+      ],
+      "expected": [
+        "PDHR \u00a73.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3869.2
+    },
+    {
+      "id": "q43",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "TP \u00a73.3"
+      ],
+      "expected": [
+        "TP \u00a73.3"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1587.2
+    },
+    {
+      "id": "q44",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "TP \u00a73.4"
+      ],
+      "expected": [
+        "TP \u00a73.4"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 2609.4
+    },
+    {
+      "id": "q45",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "llm_judge",
+      "retries": 0,
+      "cited": [
+        "AM \u00a73.1",
+        "AM \u00a73.2",
+        "TP \u00a78.3"
+      ],
+      "expected": [
+        "AM \u00a73.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 3378.3
+    },
+    {
+      "id": "q46",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "AM \u00a73.1"
+      ],
+      "expected": [
+        "AM \u00a73.1"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1344.6
+    },
+    {
+      "id": "q47",
+      "in_scope": true,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 0,
+      "cited": [
+        "AM \u00a71.2",
+        "TP \u00a78.1"
+      ],
+      "expected": [
+        "AM \u00a71.2"
+      ],
+      "correct_citation": true,
+      "unsupported_refs": [],
+      "latency_ms": 1749.7
+    },
+    {
+      "id": "q48",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3498.5
+    },
+    {
+      "id": "q49",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 2842.0
+    },
+    {
+      "id": "q50",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3968.8
+    },
+    {
+      "id": "q51",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 2630.8
+    },
+    {
+      "id": "q52",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3165.0
+    },
+    {
+      "id": "q53",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 17077.9
+    },
+    {
+      "id": "q54",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "heuristic_reject",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 13821.4
+    },
+    {
+      "id": "q55",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3792.4
+    },
+    {
+      "id": "q56",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3024.3
+    },
+    {
+      "id": "q57",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 17860.7
+    },
+    {
+      "id": "q58",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 13935.1
+    },
+    {
+      "id": "q59",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3256.1
+    },
+    {
+      "id": "q60",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 12430.6
+    },
+    {
+      "id": "q61",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3610.6
+    },
+    {
+      "id": "q62",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 14322.9
+    },
+    {
+      "id": "q63",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 15663.4
+    },
+    {
+      "id": "q64",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 4627.5
+    },
+    {
+      "id": "q65",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 11537.8
+    },
+    {
+      "id": "q66",
+      "in_scope": false,
+      "source_used": "policy_kb",
+      "grade_method": "heuristic_accept",
+      "retries": 1,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 3132.4
+    },
+    {
+      "id": "q67",
+      "in_scope": false,
+      "source_used": "web",
+      "grade_method": "llm_judge",
+      "retries": 2,
+      "cited": [],
+      "expected": [],
+      "correct_citation": false,
+      "unsupported_refs": [],
+      "latency_ms": 12971.6
+    }
+  ]
+}

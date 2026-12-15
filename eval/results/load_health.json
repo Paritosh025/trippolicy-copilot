@@ -1,0 +1,15 @@
+{
+  "endpoint": "health",
+  "requests": 500,
+  "concurrency": 50,
+  "status_codes": {
+    "200": 500
+  },
+  "error_rate": 0.0,
+  "throughput_rps": 121.61,
+  "latency_ms": {
+    "p50": 277.8,
+    "p95": 1184.4,
+    "max": 2295.2
+  }
+}

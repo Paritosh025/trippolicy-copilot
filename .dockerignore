@@ -1,0 +1,22 @@
+.env
+.venv
+.venv-bench
+.cache
+.git
+.github
+.pytest_cache
+.ruff_cache
+__pycache__
+*.pyc
+data/*.db
+data/*.db-*
+data/index
+data/uploads
+eval/results
+tests
+# Neon CLI project config (not needed in the image)
+.neon
+node_modules/
+neon.ts
+package.json
+package-lock.json

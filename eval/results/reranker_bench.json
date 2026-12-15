@@ -1,0 +1,56 @@
+[
+  {
+    "model": "Xenova/ms-marco-MiniLM-L-6-v2",
+    "candidates": 8,
+    "load_s": 0.7,
+    "hit@1": 0.957,
+    "mrr": 0.971,
+    "rerank_p50_ms": 389.6,
+    "rerank_p95_ms": 506.4
+  },
+  {
+    "model": "Xenova/ms-marco-MiniLM-L-6-v2",
+    "candidates": 5,
+    "load_s": 0.7,
+    "hit@1": 0.957,
+    "mrr": 0.968,
+    "rerank_p50_ms": 222.4,
+    "rerank_p95_ms": 301.8
+  },
+  {
+    "model": "jinaai/jina-reranker-v1-tiny-en",
+    "candidates": 8,
+    "load_s": 8.55,
+    "hit@1": 0.787,
+    "mrr": 0.864,
+    "rerank_p50_ms": 301.8,
+    "rerank_p95_ms": 474.2
+  },
+  {
+    "model": "jinaai/jina-reranker-v1-tiny-en",
+    "candidates": 5,
+    "load_s": 8.55,
+    "hit@1": 0.787,
+    "mrr": 0.872,
+    "rerank_p50_ms": 202.3,
+    "rerank_p95_ms": 328.0
+  },
+  {
+    "model": "jinaai/jina-reranker-v1-turbo-en",
+    "candidates": 8,
+    "load_s": 8.84,
+    "hit@1": 0.872,
+    "mrr": 0.924,
+    "rerank_p50_ms": 634.9,
+    "rerank_p95_ms": 1144.0
+  },
+  {
+    "model": "jinaai/jina-reranker-v1-turbo-en",
+    "candidates": 5,
+    "load_s": 8.84,
+    "hit@1": 0.872,
+    "mrr": 0.922,
+    "rerank_p50_ms": 388.2,
+    "rerank_p95_ms": 656.8
+  }
+]

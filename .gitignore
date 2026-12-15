@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# environments and caches
+.venv/
+.venv-bench/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.vscode/
+
+# runtime data (never commit user data or audit logs)
+data/*.db
+data/*.db-*
+data/index/
+data/index_bench/
+data/uploads/
+
+# private interview notes
+RESUME_NOTES.md
+.neon
+node_modules/
+# Neon CLI project link (local tooling, not part of the app)
+neon.ts
+package.json
+package-lock.json

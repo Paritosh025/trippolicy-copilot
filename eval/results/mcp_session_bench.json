@@ -1,0 +1,16 @@
+{
+  "calls": 10,
+  "per_call": {
+    "first_call_ms": 3379.9,
+    "median_ms": 1504.5,
+    "median_after_first_ms": 1492.2,
+    "total_ms": 17034.2
+  },
+  "persistent": {
+    "first_call_ms": 1349.7,
+    "median_ms": 5.9,
+    "median_after_first_ms": 5.9,
+    "total_ms": 1403.7
+  },
+  "per_call_overhead_saved_pct": 91.8
+}

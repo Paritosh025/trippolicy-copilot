@@ -1,0 +1,23 @@
+[project]
+name = "trippolicy-copilot"
+version = "3.0.0"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 135
+target-version = "py312"
+extend-exclude = [".venv", ".venv-bench", ".cache", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "ASYNC"]
+ignore = ["S101", "S311", "B008", "UP040"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S105", "S106"]
+"eval/*" = ["S603", "S607", "ASYNC240", "ASYNC230"]

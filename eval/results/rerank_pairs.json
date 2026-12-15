@@ -1,0 +1,848 @@
+[
+ {
+  "id": "q01",
+  "question": "My flight to Singapore is about 12 hours, am I allowed to book business?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.2 Cabin class\nEconomy class is the standard cabin for all flights. Premium economy is allowed for flights with a scheduled flight time of more than 6 hours. Business class is allowed only for flights with a scheduled flight time of more than 9 hours and requires prior approval from a Vice President. First class is never reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.3 Lowest logical fare\nEmployees must select the lowest logical fare available within a two-hour window of their preferred departure time, unless the cheaper option adds an overnight stay or more than one additional connection.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.3 Baggage and seats\nOne checked bag is reimbursed for trips longer than 3 nights. Paid seat selection is reimbursed only for flights longer than 4 hours or for employees with a documented medical need."
+  ],
+  "relevant": [
+   false,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q02",
+  "question": "Can I sit in premium economy on a 7-hour flight to New York?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.2 Cabin class\nEconomy class is the standard cabin for all flights. Premium economy is allowed for flights with a scheduled flight time of more than 6 hours. Business class is allowed only for flights with a scheduled flight time of more than 9 hours and requires prior approval from a Vice President. First class is never reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.3 Baggage and seats\nOne checked bag is reimbursed for trips longer than 3 nights. Paid seat selection is reimbursed only for flights longer than 4 hours or for employees with a documented medical need.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.3 Lowest logical fare\nEmployees must select the lowest logical fare available within a two-hour window of their preferred departure time, unless the cheaper option adds an overnight stay or more than one additional connection."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q03",
+  "question": "Is first class ever paid by the company?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.2 Cabin class\nEconomy class is the standard cabin for all flights. Premium economy is allowed for flights with a scheduled flight time of more than 6 hours. Business class is allowed only for flights with a scheduled flight time of more than 9 hours and requires prior approval from a Vice President. First class is never reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.1 Rail class\nSecond class is the standard for rail travel. First class is allowed for journeys longer than 3 hours or when the first-class fare is no more than 20 percent above the second-class fare.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.2 Non-reimbursable items\nThe following are never reimbursed: fines and penalties, minibar items, in-room movies, spa services, personal clothing, and cancellation fees caused by personal reasons.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.2 Rail passes\nEmployees who travel by rail more than 30 times per year may request a company-paid annual rail pass through their manager."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q04",
+  "question": "How much can I spend on a hotel room per night in Zurich?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.2 Nightly rate limits\nThe maximum nightly room rate, excluding breakfast and city taxes, depends on the city tier defined in the Per Diem and Hotel Rate Schedule. Tier A cities have a limit of 220 EUR per night, Tier B cities 160 EUR per night and Tier C cities 120 EUR per night. During major trade fairs the limit may be exceeded by up to 50 percent if the manager approves in advance.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.1 Tier A cities (220 EUR per night)\nLondon, Paris, Zurich, Geneva, Oslo, New York, San Francisco, Boston, Tokyo, Singapore, Hong Kong, Sydney, Dubai.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.4 Private accommodation\nStaying with friends or family is allowed. A flat accommodation allowance of 20 EUR per night is paid instead of hotel costs.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.2 Tier B cities (160 EUR per night)\nMunich, Frankfurt, Hamburg, Berlin, Amsterdam, Copenhagen, Stockholm, Vienna, Milan, Barcelona, Madrid, Brussels, Dublin, Chicago, Toronto, Seoul.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.3 Tier C cities (120 EUR per night)\nAll other cities, including Dortmund, Cologne, D\u00fcsseldorf, Leipzig, Prague, Warsaw, Lisbon, Budapest, Krakow, Bangalore, Mumbai, Delhi, Istanbul."
+  ],
+  "relevant": [
+   true,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q05",
+  "question": "What's the nightly hotel cap for Munich?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.2 Nightly rate limits\nThe maximum nightly room rate, excluding breakfast and city taxes, depends on the city tier defined in the Per Diem and Hotel Rate Schedule. Tier A cities have a limit of 220 EUR per night, Tier B cities 160 EUR per night and Tier C cities 120 EUR per night. During major trade fairs the limit may be exceeded by up to 50 percent if the manager approves in advance.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.2 Tier B cities (160 EUR per night)\nMunich, Frankfurt, Hamburg, Berlin, Amsterdam, Copenhagen, Stockholm, Vienna, Milan, Barcelona, Madrid, Brussels, Dublin, Chicago, Toronto, Seoul.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.3 Tier C cities (120 EUR per night)\nAll other cities, including Dortmund, Cologne, D\u00fcsseldorf, Leipzig, Prague, Warsaw, Lisbon, Budapest, Krakow, Bangalore, Mumbai, Delhi, Istanbul.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.4 Trade fair surcharge\nDuring trade fairs listed by the corporate travel team (for example in Frankfurt, Munich, Hanover and D\u00fcsseldorf), the nightly limit may be exceeded by up to 50 percent with prior manager approval, as stated in the Business Travel Policy clause 5.2.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.1 Tier A cities (220 EUR per night)\nLondon, Paris, Zurich, Geneva, Oslo, New York, San Francisco, Boston, Tokyo, Singapore, Hong Kong, Sydney, Dubai."
+  ],
+  "relevant": [
+   false,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q06",
+  "question": "Hotel budget per night for a trip to Dortmund?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.3 Tier C cities (120 EUR per night)\nAll other cities, including Dortmund, Cologne, D\u00fcsseldorf, Leipzig, Prague, Warsaw, Lisbon, Budapest, Krakow, Bangalore, Mumbai, Delhi, Istanbul.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.2 Nightly rate limits\nThe maximum nightly room rate, excluding breakfast and city taxes, depends on the city tier defined in the Per Diem and Hotel Rate Schedule. Tier A cities have a limit of 220 EUR per night, Tier B cities 160 EUR per night and Tier C cities 120 EUR per night. During major trade fairs the limit may be exceeded by up to 50 percent if the manager approves in advance.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.2 Tier B cities (160 EUR per night)\nMunich, Frankfurt, Hamburg, Berlin, Amsterdam, Copenhagen, Stockholm, Vienna, Milan, Barcelona, Madrid, Brussels, Dublin, Chicago, Toronto, Seoul.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.1 Tier A cities (220 EUR per night)\nLondon, Paris, Zurich, Geneva, Oslo, New York, San Francisco, Boston, Tokyo, Singapore, Hong Kong, Sydney, Dubai.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.4 Trade fair surcharge\nDuring trade fairs listed by the corporate travel team (for example in Frankfurt, Munich, Hanover and D\u00fcsseldorf), the nightly limit may be exceeded by up to 50 percent with prior manager approval, as stated in the Business Travel Policy clause 5.2."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q07",
+  "question": "There is a big trade fair in Frankfurt, can my hotel cost more than usual?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.4 Trade fair surcharge\nDuring trade fairs listed by the corporate travel team (for example in Frankfurt, Munich, Hanover and D\u00fcsseldorf), the nightly limit may be exceeded by up to 50 percent with prior manager approval, as stated in the Business Travel Policy clause 5.2.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.2 Nightly rate limits\nThe maximum nightly room rate, excluding breakfast and city taxes, depends on the city tier defined in the Per Diem and Hotel Rate Schedule. Tier A cities have a limit of 220 EUR per night, Tier B cities 160 EUR per night and Tier C cities 120 EUR per night. During major trade fairs the limit may be exceeded by up to 50 percent if the manager approves in advance.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.2 Tier B cities (160 EUR per night)\nMunich, Frankfurt, Hamburg, Berlin, Amsterdam, Copenhagen, Stockholm, Vienna, Milan, Barcelona, Madrid, Brussels, Dublin, Chicago, Toronto, Seoul.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.3 Tier C cities (120 EUR per night)\nAll other cities, including Dortmund, Cologne, D\u00fcsseldorf, Leipzig, Prague, Warsaw, Lisbon, Budapest, Krakow, Bangalore, Mumbai, Delhi, Istanbul.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose."
+  ],
+  "relevant": [
+   true,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q08",
+  "question": "I'm staying 3 weeks in Berlin, should I book a hotel?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.3 Long stays\nFor stays longer than 14 consecutive nights in the same city, employees should book a serviced apartment, which must not exceed 80 percent of the city's nightly hotel limit when averaged over the stay.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.3 Tier C cities (120 EUR per night)\nAll other cities, including Dortmund, Cologne, D\u00fcsseldorf, Leipzig, Prague, Warsaw, Lisbon, Budapest, Krakow, Bangalore, Mumbai, Delhi, Istanbul.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.1 Hotel standard\nEmployees should stay in hotels of up to 4-star category. Hotels must be booked through the corporate portal, which shows negotiated company rates first.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.2 Nightly rate limits\nThe maximum nightly room rate, excluding breakfast and city taxes, depends on the city tier defined in the Per Diem and Hotel Rate Schedule. Tier A cities have a limit of 220 EUR per night, Tier B cities 160 EUR per night and Tier C cities 120 EUR per night. During major trade fairs the limit may be exceeded by up to 50 percent if the manager approves in advance.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.2 Tier B cities (160 EUR per night)\nMunich, Frankfurt, Hamburg, Berlin, Amsterdam, Copenhagen, Stockholm, Vienna, Milan, Barcelona, Madrid, Brussels, Dublin, Chicago, Toronto, Seoul."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q09",
+  "question": "If I stay at my cousin's place, do I get anything?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.4 Private accommodation\nStaying with friends or family is allowed. A flat accommodation allowance of 20 EUR per night is paid instead of hotel costs.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.2 Non-reimbursable items\nThe following are never reimbursed: fines and penalties, minibar items, in-room movies, spa services, personal clothing, and cancellation fees caused by personal reasons.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.4 Airline loyalty and upgrades\nEmployees may keep personal loyalty points. Upgrades paid by the company are not allowed; upgrades with personal points or at the airline's discretion are permitted.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.3 Long stays\nFor stays longer than 14 consecutive nights in the same city, employees should book a serviced apartment, which must not exceed 80 percent of the city's nightly hotel limit when averaged over the stay."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q10",
+  "question": "How much meal allowance do I get for a full day in Hamburg?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.1 Domestic per diem\nFor business trips within Germany the daily meal allowance is 28 EUR for a full 24-hour day and 14 EUR for arrival and departure days or absences of more than 8 hours.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.3 Asia and Middle East\nJapan 50 EUR / 33 EUR. China 48 EUR / 32 EUR. India 32 EUR / 21 EUR. Singapore 54 EUR / 36 EUR. United Arab Emirates 65 EUR / 44 EUR. South Korea 48 EUR / 32 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.1 Europe\nFrance 53 EUR / 36 EUR. United Kingdom 52 EUR / 35 EUR. Switzerland 64 EUR / 43 EUR. Netherlands 47 EUR / 32 EUR. Austria 40 EUR / 27 EUR. Italy 42 EUR / 28 EUR. Spain 34 EUR / 23 EUR. Poland 29 EUR / 20 EUR. Czech Republic 32 EUR / 21 EUR. Sweden 66 EUR / 44 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.2 Americas\nUnited States 59 EUR / 40 EUR. Canada 54 EUR / 36 EUR. Brazil 46 EUR / 31 EUR. Mexico 48 EUR / 32 EUR."
+  ],
+  "relevant": [
+   false,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q11",
+  "question": "Daily food allowance in Japan?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.3 Asia and Middle East\nJapan 50 EUR / 33 EUR. China 48 EUR / 32 EUR. India 32 EUR / 21 EUR. Singapore 54 EUR / 36 EUR. United Arab Emirates 65 EUR / 44 EUR. South Korea 48 EUR / 32 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.1 Domestic per diem\nFor business trips within Germany the daily meal allowance is 28 EUR for a full 24-hour day and 14 EUR for arrival and departure days or absences of more than 8 hours.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.1 Europe\nFrance 53 EUR / 36 EUR. United Kingdom 52 EUR / 35 EUR. Switzerland 64 EUR / 43 EUR. Netherlands 47 EUR / 32 EUR. Austria 40 EUR / 27 EUR. Italy 42 EUR / 28 EUR. Spain 34 EUR / 23 EUR. Poland 29 EUR / 20 EUR. Czech Republic 32 EUR / 21 EUR. Sweden 66 EUR / 44 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.2 Americas\nUnited States 59 EUR / 40 EUR. Canada 54 EUR / 36 EUR. Brazil 46 EUR / 31 EUR. Mexico 48 EUR / 32 EUR."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q12",
+  "question": "What per diem applies for a trip to Kenya?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.1 Domestic per diem\nFor business trips within Germany the daily meal allowance is 28 EUR for a full 24-hour day and 14 EUR for arrival and departure days or absences of more than 8 hours.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.3 Meals provided\nIf breakfast is included in the hotel rate, the per diem is reduced by 20 percent of the full-day rate. If lunch or dinner is provided by the company or a customer, the per diem is reduced by 40 percent of the full-day rate for each meal.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.2 International per diem\nFor trips abroad the meal allowance follows the country rates in the Per Diem and Hotel Rate Schedule. If the country is not listed, the rate for \"Other countries\" applies."
+  ],
+  "relevant": [
+   false,
+   false,
+   false,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "q13",
+  "question": "Breakfast is included in my hotel, does that change my allowance?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.3 Meals provided\nIf breakfast is included in the hotel rate, the per diem is reduced by 20 percent of the full-day rate. If lunch or dinner is provided by the company or a customer, the per diem is reduced by 40 percent of the full-day rate for each meal.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.4 Private accommodation\nStaying with friends or family is allowed. A flat accommodation allowance of 20 EUR per night is paid instead of hotel costs.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.3 Asia and Middle East\nJapan 50 EUR / 33 EUR. China 48 EUR / 32 EUR. India 32 EUR / 21 EUR. Singapore 54 EUR / 36 EUR. United Arab Emirates 65 EUR / 44 EUR. South Korea 48 EUR / 32 EUR.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.2 International per diem\nFor trips abroad the meal allowance follows the country rates in the Per Diem and Hotel Rate Schedule. If the country is not listed, the rate for \"Other countries\" applies."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q14",
+  "question": "Can I expense wine at a team dinner?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.3 Meals provided\nIf breakfast is included in the hotel rate, the per diem is reduced by 20 percent of the full-day rate. If lunch or dinner is provided by the company or a customer, the per diem is reduced by 40 percent of the full-day rate for each meal.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.2 International per diem\nFor trips abroad the meal allowance follows the country rates in the Per Diem and Hotel Rate Schedule. If the country is not listed, the rate for \"Other countries\" applies.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.1 Domestic per diem\nFor business trips within Germany the daily meal allowance is 28 EUR for a full 24-hour day and 14 EUR for arrival and departure days or absences of more than 8 hours."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q15",
+  "question": "How much can I spend per person when taking a customer out to dinner?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.3 Meals provided\nIf breakfast is included in the hotel rate, the per diem is reduced by 20 percent of the full-day rate. If lunch or dinner is provided by the company or a customer, the per diem is reduced by 40 percent of the full-day rate for each meal.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.1 Domestic per diem\nFor business trips within Germany the daily meal allowance is 28 EUR for a full 24-hour day and 14 EUR for arrival and departure days or absences of more than 8 hours."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q16",
+  "question": "How many days ahead must I book a trip to Chicago?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 11. Sustainability > 11.1 Rail before air\nJourneys under 600 km should be made by rail. Flights on routes where a direct rail connection under 4 hours exists are not reimbursed unless the manager approves an exception.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.3 Long stays\nFor stays longer than 14 consecutive nights in the same city, employees should book a serviced apartment, which must not exceed 80 percent of the city's nightly hotel limit when averaged over the stay.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.3 Lowest logical fare\nEmployees must select the lowest logical fare available within a two-hour window of their preferred departure time, unless the cheaper option adds an overnight stay or more than one additional connection."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q17",
+  "question": "Can I book directly on the airline website?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.1 Booking channel\nAll flights, rail tickets, hotels and rental cars must be booked through the corporate travel portal or the contracted travel management company. Bookings made directly with suppliers are only reimbursed if the portal could not offer a comparable option, and the employee must attach a screenshot of the portal search.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.3 Lowest logical fare\nEmployees must select the lowest logical fare available within a two-hour window of their preferred departure time, unless the cheaper option adds an overnight stay or more than one additional connection.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.3 Traveller tracking\nAll bookings made through the corporate portal are automatically registered with the traveller-tracking service. Employees who book outside the portal must register their itinerary manually within 24 hours."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q18",
+  "question": "Do I have to take the cheapest flight?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.3 Lowest logical fare\nEmployees must select the lowest logical fare available within a two-hour window of their preferred departure time, unless the cheaper option adds an overnight stay or more than one additional connection.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.2 Cabin class\nEconomy class is the standard cabin for all flights. Premium economy is allowed for flights with a scheduled flight time of more than 6 hours. Business class is allowed only for flights with a scheduled flight time of more than 9 hours and requires prior approval from a Vice President. First class is never reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.3 Baggage and seats\nOne checked bag is reimbursed for trips longer than 3 nights. Paid seat selection is reimbursed only for flights longer than 4 hours or for employees with a documented medical need.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q19",
+  "question": "Should I fly or take the train from Dortmund to Munich?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 11. Sustainability > 11.1 Rail before air\nJourneys under 600 km should be made by rail. Flights on routes where a direct rail connection under 4 hours exists are not reimbursed unless the manager approves an exception.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.1 Rail class\nSecond class is the standard for rail travel. First class is allowed for journeys longer than 3 hours or when the first-class fare is no more than 20 percent above the second-class fare.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.3 Tier C cities (120 EUR per night)\nAll other cities, including Dortmund, Cologne, D\u00fcsseldorf, Leipzig, Prague, Warsaw, Lisbon, Budapest, Krakow, Bangalore, Mumbai, Delhi, Istanbul."
+  ],
+  "relevant": [
+   true,
+   true,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q20",
+  "question": "Is first class on the train allowed for a 4 hour ride?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.1 Rail class\nSecond class is the standard for rail travel. First class is allowed for journeys longer than 3 hours or when the first-class fare is no more than 20 percent above the second-class fare.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.2 Cabin class\nEconomy class is the standard cabin for all flights. Premium economy is allowed for flights with a scheduled flight time of more than 6 hours. Business class is allowed only for flights with a scheduled flight time of more than 9 hours and requires prior approval from a Vice President. First class is never reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.3 Lowest logical fare\nEmployees must select the lowest logical fare available within a two-hour window of their preferred departure time, unless the cheaper option adds an overnight stay or more than one additional connection.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q21",
+  "question": "I travel by train constantly, can the company pay for an annual pass?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.2 Rail passes\nEmployees who travel by rail more than 30 times per year may request a company-paid annual rail pass through their manager.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.1 Booking channel\nAll flights, rail tickets, hotels and rental cars must be booked through the corporate travel portal or the contracted travel management company. Bookings made directly with suppliers are only reimbursed if the portal could not offer a comparable option, and the employee must attach a screenshot of the portal search.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.4 Airline loyalty and upgrades\nEmployees may keep personal loyalty points. Upgrades paid by the company are not allowed; upgrades with personal points or at the airline's discretion are permitted."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q22",
+  "question": "Who needs to sign off on my trip to Paris?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.3 Traveller tracking\nAll bookings made through the corporate portal are automatically registered with the traveller-tracking service. Employees who book outside the portal must register their itinerary manually within 24 hours.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.3 Long stays\nFor stays longer than 14 consecutive nights in the same city, employees should book a serviced apartment, which must not exceed 80 percent of the city's nightly hotel limit when averaged over the stay.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.4 Airline loyalty and upgrades\nEmployees may keep personal loyalty points. Upgrades paid by the company are not allowed; upgrades with personal points or at the airline's discretion are permitted."
+  ],
+  "relevant": [
+   false,
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q23",
+  "question": "My trip costs 12,000 EUR. Which approvals are required?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.2 Cost thresholds\nTrips with an estimated total cost above 3,000 EUR additionally need approval from the department head. Trips above 10,000 EUR additionally need approval from the CFO.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose."
+  ],
+  "relevant": [
+   true,
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q24",
+  "question": "My hotel is above the limit, what do I need to put in the approval request?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.3 Policy exceptions\nAny booking that violates this policy, for example a higher cabin class or a hotel above the nightly limit, must be listed as an exception in the approval request with a business justification. Exceptions approved by the manager are logged in the travel audit trail.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.2 Nightly rate limits\nThe maximum nightly room rate, excluding breakfast and city taxes, depends on the city tier defined in the Per Diem and Hotel Rate Schedule. Tier A cities have a limit of 220 EUR per night, Tier B cities 160 EUR per night and Tier C cities 120 EUR per night. During major trade fairs the limit may be exceeded by up to 50 percent if the manager approves in advance.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 1. City tiers for hotel limits > 1.4 Trade fair surcharge\nDuring trade fairs listed by the corporate travel team (for example in Frankfurt, Munich, Hanover and D\u00fcsseldorf), the nightly limit may be exceeded by up to 50 percent with prior manager approval, as stated in the Business Travel Policy clause 5.2."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q25",
+  "question": "My manager has not answered my approval request for a week",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.4 Approval timing\nManagers must respond to approval requests within two business days. Requests without a response are escalated to the department head automatically.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.3 Self-approval\nNobody may approve their own travel. Managers' trips are approved by their own line manager.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.1 Audit trail\nEvery approval, rejection and exception decision is stored in the travel audit trail together with the approver, the timestamp and the justification, and kept for ten years as required by German commercial and tax law."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q26",
+  "question": "Can a manager approve their own business trip?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.3 Self-approval\nNobody may approve their own travel. Managers' trips are approved by their own line manager.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.4 Approval timing\nManagers must respond to approval requests within two business days. Requests without a response are escalated to the department head automatically.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.3 Policy exceptions\nAny booking that violates this policy, for example a higher cabin class or a hotel above the nightly limit, must be listed as an exception in the approval request with a business justification. Exceptions approved by the manager are logged in the travel audit trail.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.3 Bleisure travel\nEmployees may extend a business trip for private reasons if the company pays no additional cost. Hotel nights and meals during the private part are paid by the employee."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q27",
+  "question": "Is 'I prefer this airline for my status' a valid reason for an exception?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 2. Exceptions > 2.2 Valid business reasons\nValid reasons include customer-requested schedules, no compliant option available, medical needs, safety concerns, and trade fair pricing. Personal preference, loyalty status and comfort are not valid reasons.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.3 Policy exceptions\nAny booking that violates this policy, for example a higher cabin class or a hotel above the nightly limit, must be listed as an exception in the approval request with a business justification. Exceptions approved by the manager are logged in the travel audit trail.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 2. Exceptions > 2.1 How to request an exception\nThe traveller lists every deviation from policy in the approval request, states the business reason, and estimates the additional cost compared with the compliant option.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.4 Airline loyalty and upgrades\nEmployees may keep personal loyalty points. Upgrades paid by the company are not allowed; upgrades with personal points or at the airline's discretion are permitted.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 2. Exceptions > 2.3 Repeated exceptions\nIf the same employee requests more than three exceptions in a quarter, the travel team reviews the pattern with the employee's manager."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q28",
+  "question": "Can I travel to a country rated level 4?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.2 Restrictions by risk level\nTravel to level 3 destinations requires approval from the Head of Corporate Security in addition to the normal approvals, and a mandatory pre-travel security briefing. Travel to level 4 destinations is prohibited.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.1 Rail class\nSecond class is the standard for rail travel. First class is allowed for journeys longer than 3 hours or when the first-class fare is no more than 20 percent above the second-class fare.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q29",
+  "question": "What do I need before travelling to a level 3 destination?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.2 Restrictions by risk level\nTravel to level 3 destinations requires approval from the Head of Corporate Security in addition to the normal approvals, and a mandatory pre-travel security briefing. Travel to level 4 destinations is prohibited.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.2 Additional approvals\nBusiness class flights: Vice President approval in addition to the standard approvals. Level 3 risk destinations: Head of Corporate Security. Trips by interns and working students abroad: HR business partner in addition to the manager.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 11. Sustainability > 11.1 Rail before air\nJourneys under 600 km should be made by rail. Flights on routes where a direct rail connection under 4 hours exists are not reimbursed unless the manager approves an exception."
+  ],
+  "relevant": [
+   true,
+   false,
+   true,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q30",
+  "question": "Who classifies the danger level of destinations?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.1 Travel risk levels\nDestinations are classified by the corporate security team into risk levels 1 (low) to 4 (extreme), based on the German Federal Foreign Office travel advice and the company's security provider.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.2 Restrictions by risk level\nTravel to level 3 destinations requires approval from the Head of Corporate Security in addition to the normal approvals, and a mandatory pre-travel security briefing. Travel to level 4 destinations is prohibited.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.2 Additional approvals\nBusiness class flights: Vice President approval in addition to the standard approvals. Level 3 risk destinations: Head of Corporate Security. Trips by interns and working students abroad: HR business partner in addition to the manager.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 2. Exceptions > 2.1 How to request an exception\nThe traveller lists every deviation from policy in the approval request, states the business reason, and estimates the additional cost compared with the compliant option.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.1 Audit trail\nEvery approval, rejection and exception decision is stored in the travel audit trail together with the approver, the timestamp and the justification, and kept for ten years as required by German commercial and tax law."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q31",
+  "question": "What number do I call in an emergency abroad?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.4 Emergencies\nIn an emergency, travellers call the 24/7 assistance hotline printed on the back of their company ID card. Medical emergencies abroad are covered by the company's group travel insurance.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.3 Asia and Middle East\nJapan 50 EUR / 33 EUR. China 48 EUR / 32 EUR. India 32 EUR / 21 EUR. Singapore 54 EUR / 36 EUR. United Arab Emirates 65 EUR / 44 EUR. South Korea 48 EUR / 32 EUR.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 2. Exceptions > 2.1 How to request an exception\nThe traveller lists every deviation from policy in the approval request, states the business reason, and estimates the additional cost compared with the compliant option.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.2 International per diem\nFor trips abroad the meal allowance follows the country rates in the Per Diem and Hotel Rate Schedule. If the country is not listed, the rate for \"Other countries\" applies."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q32",
+  "question": "Does the company pay for my visa?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 10. Visas, insurance and health > 10.1 Visas\nThe company reimburses visa fees and the cost of visa services. Employees are responsible for checking entry requirements early enough; the travel management company provides a visa check for every international booking.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.1 Booking channel\nAll flights, rail tickets, hotels and rental cars must be booked through the corporate travel portal or the contracted travel management company. Bookings made directly with suppliers are only reimbursed if the portal could not offer a comparable option, and the employee must attach a screenshot of the portal search.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.4 Airline loyalty and upgrades\nEmployees may keep personal loyalty points. Upgrades paid by the company are not allowed; upgrades with personal points or at the airline's discretion are permitted.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.2 Rail passes\nEmployees who travel by rail more than 30 times per year may request a company-paid annual rail pass through their manager."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q33",
+  "question": "Is my lost suitcase covered by insurance?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 10. Visas, insurance and health > 10.2 Insurance\nGroup travel insurance covers medical treatment abroad, repatriation, and lost luggage up to 2,000 EUR. Private trips combined with business trips are covered only for the business part.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 9. Duty of care and travel risk > 9.4 Emergencies\nIn an emergency, travellers call the 24/7 assistance hotline printed on the back of their company ID card. Medical emergencies abroad are covered by the company's group travel insurance.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.2 Non-reimbursable items\nThe following are never reimbursed: fines and penalties, minibar items, in-room movies, spa services, personal clothing, and cancellation fees caused by personal reasons.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.3 Baggage and seats\nOne checked bag is reimbursed for trips longer than 3 nights. Paid seat selection is reimbursed only for flights longer than 4 hours or for employees with a documented medical need.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 10. Visas, insurance and health > 10.1 Visas\nThe company reimburses visa fees and the cost of visa services. Employees are responsible for checking entry requirements early enough; the travel management company provides a visa check for every international booking."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q34",
+  "question": "Will my yellow fever vaccine be reimbursed?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 10. Visas, insurance and health > 10.3 Vaccinations\nVaccinations recommended for the destination by the company doctor are reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.2 Non-reimbursable items\nThe following are never reimbursed: fines and penalties, minibar items, in-room movies, spa services, personal clothing, and cancellation fees caused by personal reasons.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.3 Baggage and seats\nOne checked bag is reimbursed for trips longer than 3 nights. Paid seat selection is reimbursed only for flights longer than 4 hours or for employees with a documented medical need.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.2 Random audits\nFinance audits a random sample of 5 percent of all trips each quarter. Reimbursements that turn out to violate policy without an approved exception are reclaimed from the employee's next salary payment."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q35",
+  "question": "When must I hand in my expense report?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.1 Submission deadline\nExpense reports must be submitted within 30 days after the end of the trip, with itemised receipts for every expense above 15 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.1 Conversion\nExpenses in foreign currencies are converted at the exchange rate on the date shown on the credit card statement, or at the European Central Bank reference rate on the day of the expense for cash payments.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.4 Approval timing\nManagers must respond to approval requests within two business days. Requests without a response are escalated to the department head automatically.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.2 Cost thresholds\nTrips with an estimated total cost above 3,000 EUR additionally need approval from the department head. Trips above 10,000 EUR additionally need approval from the CFO."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q36",
+  "question": "Can I get the minibar reimbursed?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.2 Non-reimbursable items\nThe following are never reimbursed: fines and penalties, minibar items, in-room movies, spa services, personal clothing, and cancellation fees caused by personal reasons.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.3 Baggage and seats\nOne checked bag is reimbursed for trips longer than 3 nights. Paid seat selection is reimbursed only for flights longer than 4 hours or for employees with a documented medical need.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.2 Random audits\nFinance audits a random sample of 5 percent of all trips each quarter. Reimbursements that turn out to violate policy without an approved exception are reclaimed from the employee's next salary payment."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q37",
+  "question": "Can I add two vacation days after my conference in Barcelona?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.3 Long stays\nFor stays longer than 14 consecutive nights in the same city, employees should book a serviced apartment, which must not exceed 80 percent of the city's nightly hotel limit when averaged over the stay.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.1 Submission deadline\nExpense reports must be submitted within 30 days after the end of the trip, with itemised receipts for every expense above 15 EUR.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.1 Booking channel\nAll flights, rail tickets, hotels and rental cars must be booked through the corporate travel portal or the contracted travel management company. Bookings made directly with suppliers are only reimbursed if the portal could not offer a comparable option, and the employee must attach a screenshot of the portal search.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.4 Private accommodation\nStaying with friends or family is allowed. A flat accommodation allowance of 20 EUR per night is paid instead of hotel costs."
+  ],
+  "relevant": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q38",
+  "question": "Can I take a taxi to the airport at 5 in the morning?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.2 Rental cars\nRental cars up to the compact class are allowed when they are cheaper than the combined cost of taxis and public transport, or when more than two employees travel together. Fuel must be returned full; refuelling charges by the rental company are not reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.1 When flying is allowed\nFlights are only allowed when the same journey by rail takes longer than 4 hours door to door, or when the destination is outside Europe. For domestic trips within Germany, rail is the default mode of transport.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.2 Cabin class\nEconomy class is the standard cabin for all flights. Premium economy is allowed for flights with a scheduled flight time of more than 6 hours. Business class is allowed only for flights with a scheduled flight time of more than 9 hours and requires prior approval from a Vice President. First class is never reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.3 Lowest logical fare\nEmployees must select the lowest logical fare available within a two-hour window of their preferred departure time, unless the cheaper option adds an overnight stay or more than one additional connection."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q39",
+  "question": "May I rent a car for my client visit?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.2 Rental cars\nRental cars up to the compact class are allowed when they are cheaper than the combined cost of taxis and public transport, or when more than two employees travel together. Fuel must be returned full; refuelling charges by the rental company are not reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.3 Private car use\nUse of a private car is reimbursed at 0.30 EUR per kilometre. The company does not cover damage to private vehicles.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.1 Booking channel\nAll flights, rail tickets, hotels and rental cars must be booked through the corporate travel portal or the contracted travel management company. Bookings made directly with suppliers are only reimbursed if the portal could not offer a comparable option, and the employee must attach a screenshot of the portal search.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.4 Private accommodation\nStaying with friends or family is allowed. A flat accommodation allowance of 20 EUR per night is paid instead of hotel costs."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q40",
+  "question": "How much do I get per km when driving my own car?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.3 Private car use\nUse of a private car is reimbursed at 0.30 EUR per kilometre. The company does not cover damage to private vehicles.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.2 Rental cars\nRental cars up to the compact class are allowed when they are cheaper than the combined cost of taxis and public transport, or when more than two employees travel together. Fuel must be returned full; refuelling charges by the rental company are not reimbursed.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.1 Domestic per diem\nFor business trips within Germany the daily meal allowance is 28 EUR for a full 24-hour day and 14 EUR for arrival and departure days or absences of more than 8 hours.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q41",
+  "question": "Which exchange rate is used for my USD receipts?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.1 Conversion\nExpenses in foreign currencies are converted at the exchange rate on the date shown on the credit card statement, or at the European Central Bank reference rate on the day of the expense for cash payments.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.3 Asia and Middle East\nJapan 50 EUR / 33 EUR. China 48 EUR / 32 EUR. India 32 EUR / 21 EUR. Singapore 54 EUR / 36 EUR. United Arab Emirates 65 EUR / 44 EUR. South Korea 48 EUR / 32 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.2 Americas\nUnited States 59 EUR / 40 EUR. Canada 54 EUR / 36 EUR. Brazil 46 EUR / 31 EUR. Mexico 48 EUR / 32 EUR.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q42",
+  "question": "How much cash advance can I get?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 3. Currency and exchange rates > 3.2 Corporate card\nEmployees who travel more than four times per year receive a corporate credit card. Cash advances are limited to 300 EUR per trip.",
+   "Aurelia Logistics GmbH \u2014 Per Diem and Hotel Rate Schedule 2026 > 2. International meal allowances (full day / partial day) > 2.4 Other countries\nFor countries not listed in this schedule, the meal allowance is 40 EUR for a full day and 27 EUR for a partial day.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.2 Cost thresholds\nTrips with an estimated total cost above 3,000 EUR additionally need approval from the department head. Trips above 10,000 EUR additionally need approval from the CFO.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q43",
+  "question": "Is a paid seat reservation reimbursed?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.3 Baggage and seats\nOne checked bag is reimbursed for trips longer than 3 nights. Paid seat selection is reimbursed only for flights longer than 4 hours or for employees with a documented medical need.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.2 Non-reimbursable items\nThe following are never reimbursed: fines and penalties, minibar items, in-room movies, spa services, personal clothing, and cancellation fees caused by personal reasons.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 7. Meals and per diems > 7.4 Alcohol and entertainment\nAlcohol is not reimbursed as part of the per diem. Customer entertainment is reimbursed up to 70 EUR per person and must list all attendees and the business purpose.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.1 Booking channel\nAll flights, rail tickets, hotels and rental cars must be booked through the corporate travel portal or the contracted travel management company. Bookings made directly with suppliers are only reimbursed if the portal could not offer a comparable option, and the employee must attach a screenshot of the portal search."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q44",
+  "question": "Can I keep my frequent flyer miles?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 3. Air travel > 3.4 Airline loyalty and upgrades\nEmployees may keep personal loyalty points. Upgrades paid by the company are not allowed; upgrades with personal points or at the airline's discretion are permitted.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 5. Accommodation > 5.3 Long stays\nFor stays longer than 14 consecutive nights in the same city, employees should book a serviced apartment, which must not exceed 80 percent of the city's nightly hotel limit when averaged over the stay.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.1 Audit trail\nEvery approval, rejection and exception decision is stored in the travel audit trail together with the approver, the timestamp and the justification, and kept for ten years as required by German commercial and tax law.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 4. Rail travel > 4.2 Rail passes\nEmployees who travel by rail more than 30 times per year may request a company-paid annual rail pass through their manager.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 6. Ground transport > 6.1 Taxis and ride-hailing\nTaxis and ride-hailing are reimbursed when public transport is unavailable, unsafe, or would take more than 45 minutes longer. Airport transfers by taxi are allowed before 06:00 and after 22:00."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q45",
+  "question": "What happens if finance finds a violation during an audit?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.2 Random audits\nFinance audits a random sample of 5 percent of all trips each quarter. Reimbursements that turn out to violate policy without an approved exception are reclaimed from the employee's next salary payment.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.1 Audit trail\nEvery approval, rejection and exception decision is stored in the travel audit trail together with the approver, the timestamp and the justification, and kept for ten years as required by German commercial and tax law.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.3 Policy exceptions\nAny booking that violates this policy, for example a higher cabin class or a hotel above the nightly limit, must be listed as an exception in the approval request with a business justification. Exceptions approved by the manager are logged in the travel audit trail.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 2. Exceptions > 2.1 How to request an exception\nThe traveller lists every deviation from policy in the approval request, states the business reason, and estimates the additional cost compared with the compliant option.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 2. Exceptions > 2.3 Repeated exceptions\nIf the same employee requests more than three exceptions in a quarter, the travel team reviews the pattern with the employee's manager."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q46",
+  "question": "How long are approval records kept?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.1 Audit trail\nEvery approval, rejection and exception decision is stored in the travel audit trail together with the approver, the timestamp and the justification, and kept for ten years as required by German commercial and tax law.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.4 Approval timing\nManagers must respond to approval requests within two business days. Requests without a response are escalated to the department head automatically.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 12. Expenses > 12.1 Submission deadline\nExpense reports must be submitted within 30 days after the end of the trip, with itemised receipts for every expense above 15 EUR.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 3. Audit > 3.2 Random audits\nFinance audits a random sample of 5 percent of all trips each quarter. Reimbursements that turn out to violate policy without an approved exception are reclaimed from the employee's next salary payment.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO."
+  ],
+  "relevant": [
+   true,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "id": "q47",
+  "question": "Do interns need extra approval for trips abroad?",
+  "docs": [
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.1 Who must approve\nEvery international trip needs approval from the traveller's direct manager before booking. Domestic trips need manager approval only when the estimated total cost exceeds 1,500 EUR.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.2 Additional approvals\nBusiness class flights: Vice President approval in addition to the standard approvals. Level 3 risk destinations: Head of Corporate Security. Trips by interns and working students abroad: HR business partner in addition to the manager.",
+   "Aurelia Logistics GmbH \u2014 Travel Approval Matrix and Exception Handling > 1. Approval matrix > 1.1 Standard approvals\nDomestic trip up to 1,500 EUR: no prior approval required, booking through the portal is sufficient. Domestic trip above 1,500 EUR: direct manager. Any international trip: direct manager. Any trip above 3,000 EUR: direct manager and department head. Any trip above 10,000 EUR: direct manager, department head and CFO.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 8. Approvals > 8.3 Policy exceptions\nAny booking that violates this policy, for example a higher cabin class or a hotel above the nightly limit, must be listed as an exception in the approval request with a business justification. Exceptions approved by the manager are logged in the travel audit trail.",
+   "Aurelia Logistics GmbH \u2014 Business Travel Policy (v4.2, effective 1 January 2026) > 2. Booking > 2.2 Advance booking\nDomestic trips must be booked at least 7 days before departure. International trips must be booked at least 14 days before departure. Intercontinental trips must be booked at least 21 days before departure. Late bookings require a written justification in the approval request."
+  ],
+  "relevant": [
+   false,
+   true,
+   false,
+   false,
+   false
+  ]
+ }
+]

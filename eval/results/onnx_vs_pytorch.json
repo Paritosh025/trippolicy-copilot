@@ -1,0 +1,28 @@
+{
+  "queries": 47,
+  "candidates_per_query": 5,
+  "cpu": "Intel i5-5350U (2 cores), macOS 12",
+  "torch": "2.2.2",
+  "runs": [
+    {
+      "runtime": "pytorch (sentence-transformers)",
+      "load_s": 13.61,
+      "p50_ms": 390.5,
+      "p95_ms": 945.5,
+      "mean_ms": 481.3,
+      "hit@1": 0.957
+    },
+    {
+      "runtime": "onnxruntime (fastembed)",
+      "load_s": 1.07,
+      "p50_ms": 268.3,
+      "p95_ms": 815.7,
+      "mean_ms": 330.2,
+      "hit@1": 0.957
+    }
+  ],
+  "score_pearson": 1.0,
+  "max_abs_score_diff": 1e-05,
+  "same_top1": "47/47",
+  "onnx_speedup_p50": 1.46
+}

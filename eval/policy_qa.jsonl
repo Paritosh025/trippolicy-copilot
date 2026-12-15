@@ -1,0 +1,67 @@
+{"id": "q01", "question": "My flight to Singapore is about 12 hours, am I allowed to book business?", "expected_refs": ["TP \u00a73.2"]}
+{"id": "q02", "question": "Can I sit in premium economy on a 7-hour flight to New York?", "expected_refs": ["TP \u00a73.2"]}
+{"id": "q03", "question": "Is first class ever paid by the company?", "expected_refs": ["TP \u00a73.2"]}
+{"id": "q04", "question": "How much can I spend on a hotel room per night in Zurich?", "expected_refs": ["PDHR \u00a71.1", "TP \u00a75.2"]}
+{"id": "q05", "question": "What's the nightly hotel cap for Munich?", "expected_refs": ["PDHR \u00a71.2"]}
+{"id": "q06", "question": "Hotel budget per night for a trip to Dortmund?", "expected_refs": ["PDHR \u00a71.3"]}
+{"id": "q07", "question": "There is a big trade fair in Frankfurt, can my hotel cost more than usual?", "expected_refs": ["PDHR \u00a71.4", "TP \u00a75.2"]}
+{"id": "q08", "question": "I'm staying 3 weeks in Berlin, should I book a hotel?", "expected_refs": ["TP \u00a75.3"]}
+{"id": "q09", "question": "If I stay at my cousin's place, do I get anything?", "expected_refs": ["TP \u00a75.4"]}
+{"id": "q10", "question": "How much meal allowance do I get for a full day in Hamburg?", "expected_refs": ["TP \u00a77.1"]}
+{"id": "q11", "question": "Daily food allowance in Japan?", "expected_refs": ["PDHR \u00a72.3"]}
+{"id": "q12", "question": "What per diem applies for a trip to Kenya?", "expected_refs": ["PDHR \u00a72.4", "TP \u00a77.2"]}
+{"id": "q13", "question": "Breakfast is included in my hotel, does that change my allowance?", "expected_refs": ["TP \u00a77.3"]}
+{"id": "q14", "question": "Can I expense wine at a team dinner?", "expected_refs": ["TP \u00a77.4"]}
+{"id": "q15", "question": "How much can I spend per person when taking a customer out to dinner?", "expected_refs": ["TP \u00a77.4"]}
+{"id": "q16", "question": "How many days ahead must I book a trip to Chicago?", "expected_refs": ["TP \u00a72.2"]}
+{"id": "q17", "question": "Can I book directly on the airline website?", "expected_refs": ["TP \u00a72.1"]}
+{"id": "q18", "question": "Do I have to take the cheapest flight?", "expected_refs": ["TP \u00a72.3"]}
+{"id": "q19", "question": "Should I fly or take the train from Dortmund to Munich?", "expected_refs": ["TP \u00a73.1", "TP \u00a711.1"]}
+{"id": "q20", "question": "Is first class on the train allowed for a 4 hour ride?", "expected_refs": ["TP \u00a74.1"]}
+{"id": "q21", "question": "I travel by train constantly, can the company pay for an annual pass?", "expected_refs": ["TP \u00a74.2"]}
+{"id": "q22", "question": "Who needs to sign off on my trip to Paris?", "expected_refs": ["TP \u00a78.1", "AM \u00a71.1"]}
+{"id": "q23", "question": "My trip costs 12,000 EUR. Which approvals are required?", "expected_refs": ["TP \u00a78.2", "AM \u00a71.1"]}
+{"id": "q24", "question": "My hotel is above the limit, what do I need to put in the approval request?", "expected_refs": ["TP \u00a78.3", "AM \u00a72.1"]}
+{"id": "q25", "question": "My manager has not answered my approval request for a week", "expected_refs": ["TP \u00a78.4"]}
+{"id": "q26", "question": "Can a manager approve their own business trip?", "expected_refs": ["AM \u00a71.3"]}
+{"id": "q27", "question": "Is 'I prefer this airline for my status' a valid reason for an exception?", "expected_refs": ["AM \u00a72.2"]}
+{"id": "q28", "question": "Can I travel to a country rated level 4?", "expected_refs": ["TP \u00a79.2"]}
+{"id": "q29", "question": "What do I need before travelling to a level 3 destination?", "expected_refs": ["TP \u00a79.2", "AM \u00a71.2"]}
+{"id": "q30", "question": "Who classifies the danger level of destinations?", "expected_refs": ["TP \u00a79.1"]}
+{"id": "q31", "question": "What number do I call in an emergency abroad?", "expected_refs": ["TP \u00a79.4"]}
+{"id": "q32", "question": "Does the company pay for my visa?", "expected_refs": ["TP \u00a710.1"]}
+{"id": "q33", "question": "Is my lost suitcase covered by insurance?", "expected_refs": ["TP \u00a710.2"]}
+{"id": "q34", "question": "Will my yellow fever vaccine be reimbursed?", "expected_refs": ["TP \u00a710.3"]}
+{"id": "q35", "question": "When must I hand in my expense report?", "expected_refs": ["TP \u00a712.1"]}
+{"id": "q36", "question": "Can I get the minibar reimbursed?", "expected_refs": ["TP \u00a712.2"]}
+{"id": "q37", "question": "Can I add two vacation days after my conference in Barcelona?", "expected_refs": ["TP \u00a712.3"]}
+{"id": "q38", "question": "Can I take a taxi to the airport at 5 in the morning?", "expected_refs": ["TP \u00a76.1"]}
+{"id": "q39", "question": "May I rent a car for my client visit?", "expected_refs": ["TP \u00a76.2"]}
+{"id": "q40", "question": "How much do I get per km when driving my own car?", "expected_refs": ["TP \u00a76.3"]}
+{"id": "q41", "question": "Which exchange rate is used for my USD receipts?", "expected_refs": ["PDHR \u00a73.1"]}
+{"id": "q42", "question": "How much cash advance can I get?", "expected_refs": ["PDHR \u00a73.2"]}
+{"id": "q43", "question": "Is a paid seat reservation reimbursed?", "expected_refs": ["TP \u00a73.3"]}
+{"id": "q44", "question": "Can I keep my frequent flyer miles?", "expected_refs": ["TP \u00a73.4"]}
+{"id": "q45", "question": "What happens if finance finds a violation during an audit?", "expected_refs": ["AM \u00a73.2"]}
+{"id": "q46", "question": "How long are approval records kept?", "expected_refs": ["AM \u00a73.1"]}
+{"id": "q47", "question": "Do interns need extra approval for trips abroad?", "expected_refs": ["AM \u00a71.2"]}
+{"id": "q48", "question": "What is the best sushi restaurant in Tokyo?", "expected_refs": []}
+{"id": "q49", "question": "How do I reset my VPN password?", "expected_refs": []}
+{"id": "q50", "question": "What's the weather in Lisbon next week?", "expected_refs": []}
+{"id": "q51", "question": "Recommend a good laptop bag for travelling", "expected_refs": []}
+{"id": "q52", "question": "What is the capital of Australia?", "expected_refs": []}
+{"id": "q53", "question": "How many vacation days do employees get per year?", "expected_refs": []}
+{"id": "q54", "question": "Can I bring my dog to the office?", "expected_refs": []}
+{"id": "q55", "question": "Which terminal does Lufthansa use in Frankfurt?", "expected_refs": []}
+{"id": "q56", "question": "What is the company's parental leave policy?", "expected_refs": []}
+{"id": "q57", "question": "How do I book a meeting room in the Dortmund office?", "expected_refs": []}
+{"id": "q58", "question": "What's the dress code for client meetings?", "expected_refs": []}
+{"id": "q59", "question": "How do I request a new laptop?", "expected_refs": []}
+{"id": "q60", "question": "When is the next salary payment?", "expected_refs": []}
+{"id": "q61", "question": "What was the company's revenue last year?", "expected_refs": []}
+{"id": "q62", "question": "Which airline has the best lounge in Frankfurt?", "expected_refs": []}
+{"id": "q63", "question": "How do I get from Narita airport to Shinjuku?", "expected_refs": []}
+{"id": "q64", "question": "Is the Eiffel Tower open on Mondays?", "expected_refs": []}
+{"id": "q65", "question": "What's the time difference between Germany and Japan?", "expected_refs": []}
+{"id": "q66", "question": "How do I file my German tax return?", "expected_refs": []}
+{"id": "q67", "question": "Can I work from home on Fridays?", "expected_refs": []}

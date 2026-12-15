@@ -1,0 +1,267 @@
+{
+  "summary": {
+    "topology": "parallel",
+    "scenarios": 10,
+    "overall_label_accuracy": 0.9,
+    "violation_recall": 1.0,
+    "violation_detected_any_clause": 1.0,
+    "false_violation_rate_on_clean_trips": 0.333,
+    "to_approval_latency_ms": {
+      "p50": 21129.9,
+      "p95": 29140.2
+    },
+    "avg_llm_calls": 5.7,
+    "avg_tokens": 10716,
+    "avg_cost_usd": 0.00577
+  },
+  "per_scenario": [
+    {
+      "id": "s01",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": false,
+      "violated_refs": [
+        "TP \u00a711.1",
+        "TP \u00a73.1"
+      ],
+      "expected_refs": [],
+      "violation_caught": null,
+      "false_violation": true,
+      "agents": [
+        "flight_agent",
+        "hotel_agent",
+        "weather_agent"
+      ],
+      "llm_calls": 6,
+      "tokens": 11444,
+      "cost_usd": 0.00597,
+      "to_approval_ms": 29140.2,
+      "after_approval_ms": 9.7,
+      "final_status": "approved"
+    },
+    {
+      "id": "s02",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": true,
+      "violated_refs": [
+        "TP \u00a73.2"
+      ],
+      "expected_refs": [
+        "TP \u00a73.2"
+      ],
+      "violation_caught": true,
+      "false_violation": null,
+      "agents": [
+        "flight_agent",
+        "hotel_agent",
+        "weather_agent"
+      ],
+      "llm_calls": 6,
+      "tokens": 11976,
+      "cost_usd": 0.006386,
+      "to_approval_ms": 21297.2,
+      "after_approval_ms": 10.8,
+      "final_status": "approved"
+    },
+    {
+      "id": "s03",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": true,
+      "violated_refs": [
+        "PDHR \u00a71.2",
+        "TP \u00a72.2",
+        "TP \u00a75.2"
+      ],
+      "expected_refs": [
+        "PDHR \u00a71.2",
+        "TP \u00a75.2"
+      ],
+      "violation_caught": true,
+      "false_violation": null,
+      "agents": [
+        "hotel_agent"
+      ],
+      "llm_calls": 5,
+      "tokens": 8850,
+      "cost_usd": 0.00492,
+      "to_approval_ms": 21169.7,
+      "after_approval_ms": 9.5,
+      "final_status": "approved"
+    },
+    {
+      "id": "s04",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": true,
+      "violated_refs": [
+        "TP \u00a73.2"
+      ],
+      "expected_refs": [
+        "TP \u00a73.2"
+      ],
+      "violation_caught": true,
+      "false_violation": null,
+      "agents": [
+        "flight_agent",
+        "hotel_agent",
+        "weather_agent"
+      ],
+      "llm_calls": 6,
+      "tokens": 11060,
+      "cost_usd": 0.005933,
+      "to_approval_ms": 19162.1,
+      "after_approval_ms": 19.2,
+      "final_status": "approved"
+    },
+    {
+      "id": "s05",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": true,
+      "violated_refs": [
+        "TP \u00a711.1",
+        "TP \u00a72.2",
+        "TP \u00a73.1",
+        "TP \u00a73.2"
+      ],
+      "expected_refs": [
+        "TP \u00a711.1",
+        "TP \u00a73.1"
+      ],
+      "violation_caught": true,
+      "false_violation": null,
+      "agents": [
+        "flight_agent"
+      ],
+      "llm_calls": 5,
+      "tokens": 9151,
+      "cost_usd": 0.005053,
+      "to_approval_ms": 19369.1,
+      "after_approval_ms": 8.6,
+      "final_status": "approved"
+    },
+    {
+      "id": "s06",
+      "status": "awaiting_approval",
+      "overall": "needs_review",
+      "overall_ok": true,
+      "violated_refs": [],
+      "expected_refs": [],
+      "violation_caught": null,
+      "false_violation": false,
+      "agents": [
+        "flight_agent",
+        "hotel_agent",
+        "weather_agent"
+      ],
+      "llm_calls": 6,
+      "tokens": 10946,
+      "cost_usd": 0.005882,
+      "to_approval_ms": 21129.9,
+      "after_approval_ms": 9.6,
+      "final_status": "approved"
+    },
+    {
+      "id": "s07",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": true,
+      "violated_refs": [
+        "PDHR \u00a71.1",
+        "TP \u00a72.2",
+        "TP \u00a75.2"
+      ],
+      "expected_refs": [
+        "PDHR \u00a71.1",
+        "TP \u00a72.2",
+        "TP \u00a75.2"
+      ],
+      "violation_caught": true,
+      "false_violation": null,
+      "agents": [
+        "flight_agent",
+        "hotel_agent",
+        "weather_agent"
+      ],
+      "llm_calls": 6,
+      "tokens": 11817,
+      "cost_usd": 0.006342,
+      "to_approval_ms": 23937.8,
+      "after_approval_ms": 9.7,
+      "final_status": "approved"
+    },
+    {
+      "id": "s08",
+      "status": "awaiting_approval",
+      "overall": "needs_review",
+      "overall_ok": true,
+      "violated_refs": [],
+      "expected_refs": [],
+      "violation_caught": null,
+      "false_violation": false,
+      "agents": [
+        "hotel_agent"
+      ],
+      "llm_calls": 5,
+      "tokens": 8965,
+      "cost_usd": 0.004778,
+      "to_approval_ms": 16833.8,
+      "after_approval_ms": 12.4,
+      "final_status": "approved"
+    },
+    {
+      "id": "s09",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": true,
+      "violated_refs": [
+        "TP \u00a79.2"
+      ],
+      "expected_refs": [
+        "TP \u00a79.2"
+      ],
+      "violation_caught": true,
+      "false_violation": null,
+      "agents": [
+        "flight_agent",
+        "hotel_agent",
+        "weather_agent"
+      ],
+      "llm_calls": 6,
+      "tokens": 11312,
+      "cost_usd": 0.006235,
+      "to_approval_ms": 20880.0,
+      "after_approval_ms": 9.8,
+      "final_status": "approved"
+    },
+    {
+      "id": "s10",
+      "status": "awaiting_approval",
+      "overall": "violations",
+      "overall_ok": true,
+      "violated_refs": [
+        "TP \u00a711.1",
+        "TP \u00a73.1"
+      ],
+      "expected_refs": [
+        "TP \u00a711.1",
+        "TP \u00a73.1"
+      ],
+      "violation_caught": true,
+      "false_violation": null,
+      "agents": [
+        "flight_agent",
+        "hotel_agent",
+        "weather_agent"
+      ],
+      "llm_calls": 6,
+      "tokens": 11637,
+      "cost_usd": 0.006187,
+      "to_approval_ms": 23382.9,
+      "after_approval_ms": 38.2,
+      "final_status": "approved"
+    }
+  ]
+}
