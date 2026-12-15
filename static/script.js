@@ -361,12 +361,43 @@ function copyResult() {
     });
 }
 
+// Print a clean, text-based copy through a hidden iframe ("Save as PDF" in the print dialog).
+// No canvas snapshot: html2pdf rendered via canvas, which Brave's fingerprinting protection scrambles.
 function downloadPDF() {
     if (!latestMarkdown) return;
-    html2pdf().set({
-        margin: 0.4, filename: "trip-plan.pdf", html2canvas: { scale: 2, backgroundColor: "#ffffff" },
-        jsPDF: { unit: "in", format: "a4", orientation: "portrait" }, pagebreak: { mode: ["css", "legacy"] },
-    }).from($("pdfContent")).save();
+    const sources = $("sources").classList.contains("hidden") ? "" : $("sources").innerHTML;
+    const frame = document.createElement("iframe");
+    frame.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0";
+    document.body.appendChild(frame);
+    const doc = frame.contentDocument;
+    doc.open();
+    doc.write(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>Trip plan</title><style>
+        @page { size: A4; margin: 16mm 15mm; }
+        * { box-sizing: border-box; }
+        body { font: 11pt/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #111827; margin: 0; }
+        header { border-bottom: 2px solid #1e3a8a; padding-bottom: 8px; margin-bottom: 16px; }
+        header h1 { font-size: 18pt; margin: 0; color: #1e3a8a; }
+        header p { margin: 2px 0 0; color: #6b7280; font-size: 9pt; }
+        h1, h2, h3 { color: #1e3a8a; break-after: avoid; margin: 16px 0 6px; }
+        h2 { font-size: 14pt; } h3 { font-size: 12pt; }
+        p, li { margin: 4px 0; } ul, ol { padding-left: 20px; }
+        table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 9.5pt; break-inside: auto; }
+        th, td { border: 1px solid #d1d5db; padding: 5px 7px; text-align: left; vertical-align: top; }
+        th { background: #eef2ff; } tr { break-inside: avoid; }
+        code { background: #f3f4f6; padding: 0 3px; border-radius: 3px; }
+        a { color: #1d4ed8; text-decoration: none; }
+        .sources { margin-top: 18px; padding-top: 8px; border-top: 1px solid #d1d5db; font-size: 9pt; color: #374151; }
+    </style></head><body>
+        <header><h1>TripPolicy Copilot: trip plan</h1><p>Generated ${new Date().toLocaleString()}</p></header>
+        ${$("resultBox").innerHTML}
+        ${sources ? `<div class="sources">${sources}</div>` : ""}
+    </body></html>`);
+    doc.close();
+    frame.contentWindow.focus();
+    setTimeout(() => {
+        frame.contentWindow.print();
+        setTimeout(() => frame.remove(), 1000);
+    }, 250);
 }
 
 document.addEventListener("click", (e) => {
