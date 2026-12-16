@@ -1,4 +1,4 @@
-# TripPolicy Copilot
+# TripPolicy Copilot: Multi-Agent Travel Policy Assistant
 
 **Policy-aware corporate travel planning with multi-agent orchestration, corrective RAG and manager approval.**
 
