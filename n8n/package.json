@@ -1,0 +1,10 @@
+{
+  "name": "trippolicy-n8n",
+  "private": true,
+  "description": "Local n8n and a local test inbox for the TripPolicy approval workflow",
+  "engines": { "node": ">=22.22" },
+  "dependencies": {
+    "n8n": "2.35.7",
+    "maildev": "2.2.1"
+  }
+}

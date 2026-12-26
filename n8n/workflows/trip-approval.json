@@ -1,0 +1,810 @@
+{
+  "id": "tripPolicyApproval",
+  "name": "TripPolicy: trip approval by email",
+  "nodes": [
+    {
+      "id": "90ab1101-72eb-52a9-9ad7-e3cd6fbfd2b8",
+      "name": "Trip request form",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.5,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "formTitle": "Business trip request",
+        "formDescription": "Your trip is checked against the travel policy. Your manager then gets an email to approve it or ask for changes.",
+        "formFields": {
+          "values": [
+            {
+              "fieldName": "employee_email",
+              "fieldLabel": "Your email",
+              "fieldType": "email",
+              "requiredField": true
+            },
+            {
+              "fieldName": "origin",
+              "fieldLabel": "From (city)",
+              "fieldType": "text",
+              "requiredField": true,
+              "placeholder": "Dortmund"
+            },
+            {
+              "fieldName": "destination",
+              "fieldLabel": "To (city)",
+              "fieldType": "text",
+              "requiredField": true,
+              "placeholder": "Munich"
+            },
+            {
+              "fieldName": "country",
+              "fieldLabel": "Destination country",
+              "fieldType": "text",
+              "requiredField": true,
+              "placeholder": "Germany"
+            },
+            {
+              "fieldName": "purpose",
+              "fieldLabel": "Purpose of the trip",
+              "fieldType": "text",
+              "requiredField": true,
+              "placeholder": "Customer visit"
+            },
+            {
+              "fieldName": "departure",
+              "fieldLabel": "Departure date",
+              "fieldType": "date",
+              "requiredField": true
+            },
+            {
+              "fieldName": "nights",
+              "fieldLabel": "Number of nights",
+              "fieldType": "number",
+              "requiredField": true
+            },
+            {
+              "fieldName": "hotel_rate",
+              "fieldLabel": "Hotel price per night in EUR",
+              "fieldType": "number",
+              "requiredField": true
+            },
+            {
+              "fieldName": "cabin",
+              "fieldLabel": "Cabin class",
+              "fieldType": "dropdown",
+              "requiredField": true,
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Economy"
+                  },
+                  {
+                    "option": "Premium economy"
+                  },
+                  {
+                    "option": "Business"
+                  },
+                  {
+                    "option": "First"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "responseMode": "onReceived",
+        "options": {
+          "path": "trip-request",
+          "buttonLabel": "Send request",
+          "appendAttribution": false,
+          "respondWithOptions": {
+            "values": {
+              "respondWith": "text",
+              "formSubmittedText": "Thank you. You will get an email when your manager has decided."
+            }
+          }
+        }
+      },
+      "webhookId": "ed71819b-b4a2-514a-a4d6-b2aa5d8d642b"
+    },
+    {
+      "id": "c611d92a-fd3e-5681-963b-05cdad40bcbc",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "72674678-a48b-5c9c-b687-424fc7f7c4a6",
+              "name": "app_url",
+              "value": "http://127.0.0.1:8000",
+              "type": "string"
+            },
+            {
+              "id": "16d422d8-ac97-554d-9c9e-a2a5b28388e2",
+              "name": "manager_email",
+              "value": "manager@example.test",
+              "type": "string"
+            },
+            {
+              "id": "616fbe2e-b42a-5222-bf32-013ab7051f0b",
+              "name": "sender_email",
+              "value": "trippolicy@example.test",
+              "type": "string"
+            },
+            {
+              "id": "aeb1df82-8d49-5e19-8466-f590b000b260",
+              "name": "employee_email",
+              "value": "={{ $json.employee_email }}",
+              "type": "string"
+            },
+            {
+              "id": "ab36dca0-ca94-5d60-8c6c-1c6dbb024469",
+              "name": "trip",
+              "value": "={{ $json.origin }} to {{ $json.destination }}",
+              "type": "string"
+            },
+            {
+              "id": "03ee2a94-fe4c-5bdf-b376-ffdfc4adda2b",
+              "name": "message",
+              "value": "=Business trip from {{ $json.origin }} to {{ $json.destination }}, {{ $json.country }}. Purpose: {{ $json.purpose }}. Departure in {{ Math.round(DateTime.fromISO($json.departure).diff($today, 'days').days) }} days ({{ $json.departure }}). Nights: {{ $json.nights }}. Hotel price per night: {{ $json.hotel_rate }} EUR. Cabin: {{ $json.cabin }}.",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      }
+    },
+    {
+      "id": "34a4c4e2-08fc-5a3d-ac42-f490d1479029",
+      "name": "Log in as employee",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Settings').first().json.app_url }}/api/auth/dev-login",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"role\": \"employee\" } }}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "da2e3afe-7de3-59fd-b1e4-a1ccbf6e7ac7",
+      "name": "Plan trip and check policy",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Settings').first().json.app_url }}/api/travel",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"message\": $('Settings').first().json.message } }}",
+        "options": {
+          "timeout": 180000
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $json.token }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "404966d0-384c-54e2-8891-c96aaa5fe447",
+      "name": "Manager decision needed?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "d6e7a0b8-1e82-519f-8961-613a59369726",
+              "leftValue": "={{ $json.status }}",
+              "rightValue": "awaiting_approval",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "b5cc3d03-0df6-55bf-9bde-0eb2214d7359",
+      "name": "Write manager email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        -100
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// Turns the app's answer into a short, readable email for the manager.\nconst plan = $input.first().json;\nconst label = { violation: 'VIOLATION', needs_review: 'TO CHECK', compliant: 'OK' };\nconst order = { violation: 0, needs_review: 1, compliant: 2 };\nconst checks = [...(plan.compliance?.checks ?? [])].sort((a, b) => order[a.status] - order[b.status]);\nconst violations = checks.filter((c) => c.status === 'violation').length;\nconst plain = (text) => String(text ?? '').replace(/^#+\\s*/gm, '').replace(/\\*\\*/g, '').trim();\n\nconst lines = [\n  `Trip: ${$('Settings').first().json.trip}`,\n  `Requested by: ${$('Settings').first().json.employee_email}`,\n  plan.revision_count ? `Version ${plan.revision_count + 1}, after your feedback: \"${plan.human_feedback}\"` : '',\n  '',\n  `POLICY CHECK: ${violations} violation(s)`,\n  ...checks.map((c) => `${label[c.status]}: ${c.rule}. ${c.detail.replace(/^Computed: /, '')} ${(c.clause_refs ?? []).join(', ')}`),\n  '',\n  plain(plan.answer),\n];\n\nreturn [{ json: {\n  thread_id: plan.thread_id,\n  violations,\n  subject: `Trip approval: ${$('Settings').first().json.trip} (${violations} policy violation${violations === 1 ? '' : 's'})`,\n  text: lines.filter((line, i) => line !== '' || lines[i - 1] !== '').join('\\n'),\n} }];"
+      }
+    },
+    {
+      "id": "42ff7e57-d60c-599e-98b4-4eaf482230a0",
+      "name": "Ask manager and wait",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1320,
+        -100
+      ],
+      "parameters": {
+        "operation": "sendAndWait",
+        "fromEmail": "={{ $('Settings').first().json.sender_email }}",
+        "toEmail": "={{ $('Settings').first().json.manager_email }}",
+        "subject": "={{ $json.subject }}",
+        "message": "={{ $json.text }}",
+        "responseType": "customForm",
+        "defineForm": "fields",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Decision",
+              "fieldType": "dropdown",
+              "requiredField": true,
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Approve"
+                  },
+                  {
+                    "option": "Ask for changes"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Comment",
+              "fieldType": "textarea",
+              "requiredField": false,
+              "placeholder": "If you want changes, write them here. Example: hotel for 120 EUR, economy class"
+            }
+          ]
+        },
+        "options": {
+          "messageButtonLabel": "Review this trip",
+          "responseFormTitle": "Trip approval",
+          "responseFormButtonLabel": "Send decision",
+          "appendAttribution": false
+        }
+      },
+      "webhookId": "a64fd1d7-71dd-52d6-8d7c-5b0300e11f90",
+      "credentials": {
+        "smtp": {
+          "id": "trippolicyTestInbox",
+          "name": "Local test inbox"
+        }
+      }
+    },
+    {
+      "id": "5fad4422-3d2f-5694-8df5-00f03c87e84c",
+      "name": "Log in as manager",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1540,
+        -100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Settings').first().json.app_url }}/api/auth/dev-login",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"role\": \"manager\" } }}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "ca759953-7f5f-589c-b5b4-d101e13dbc22",
+      "name": "Send decision to app",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1760,
+        -100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Settings').first().json.app_url }}/api/travel/approve",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { \"thread_id\": $('Write manager email').last().json.thread_id, \"approved\": $('Ask manager and wait').last().json.data.Decision === 'Approve', \"feedback\": ($('Ask manager and wait').last().json.data.Comment || '').trim() || ($('Ask manager and wait').last().json.data.Decision === 'Approve' ? '' : 'Please make this trip follow the travel policy.') } }}",
+        "options": {
+          "timeout": 180000
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $json.token }}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b69a3312-ff73-5bc7-9513-3359ee6bcbb7",
+      "name": "New version to review?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1980,
+        -100
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "d6e7a0b8-1e82-519f-8961-613a59369726",
+              "leftValue": "={{ $json.status }}",
+              "rightValue": "awaiting_approval",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "8b7ea3f5-6d2a-5a79-9184-3f6642d6a0cd",
+      "name": "Email result to employee",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        2420,
+        0
+      ],
+      "parameters": {
+        "operation": "send",
+        "fromEmail": "={{ $('Settings').first().json.sender_email }}",
+        "toEmail": "={{ $('Settings').first().json.employee_email }}",
+        "subject": "=Your trip {{ $('Settings').first().json.trip }}: {{ $json.status }}",
+        "emailFormat": "text",
+        "text": "={{ $json.answer.replace(/^#+\\s*/gm, '').replace(/\\*\\*/g, '') }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "credentials": {
+        "smtp": {
+          "id": "trippolicyTestInbox",
+          "name": "Local test inbox"
+        }
+      }
+    },
+    {
+      "id": "71f908c6-4ccb-5c97-b52b-95801e607803",
+      "name": "Find or create trip log",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2640,
+        0
+      ],
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "trip_log",
+        "columns": {
+          "column": [
+            {
+              "name": "thread_id",
+              "type": "string"
+            },
+            {
+              "name": "employee_email",
+              "type": "string"
+            },
+            {
+              "name": "trip",
+              "type": "string"
+            },
+            {
+              "name": "status",
+              "type": "string"
+            },
+            {
+              "name": "violations",
+              "type": "number"
+            },
+            {
+              "name": "revisions",
+              "type": "number"
+            },
+            {
+              "name": "reviewer",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      }
+    },
+    {
+      "id": "0b529957-bf35-5981-868c-36c34aa3b4f1",
+      "name": "Save trip to log",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2860,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $json.id }}"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "thread_id": "={{ $('Final answer').first().json.thread_id }}",
+            "employee_email": "={{ $('Settings').first().json.employee_email }}",
+            "trip": "={{ $('Settings').first().json.trip }}",
+            "status": "={{ $('Final answer').first().json.status }}",
+            "violations": "={{ $('Final answer').first().json.violations }}",
+            "revisions": "={{ $('Final answer').first().json.revisions }}",
+            "reviewer": "={{ $('Final answer').first().json.reviewer }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "thread_id",
+              "displayName": "thread_id",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "employee_email",
+              "displayName": "employee_email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "trip",
+              "displayName": "trip",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "violations",
+              "displayName": "violations",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "revisions",
+              "displayName": "revisions",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "number",
+              "canBeUsedToMatch": true,
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "reviewer",
+              "displayName": "reviewer",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "cd6ef37c-e972-5b98-85d0-6653418b278e",
+      "name": "Final answer",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        2200,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "83adc635-bced-59cf-a9d8-dd8ca298758a",
+              "name": "thread_id",
+              "value": "={{ $json.thread_id }}",
+              "type": "string"
+            },
+            {
+              "id": "100fc249-b44f-5d4b-a2ad-8ea06259a247",
+              "name": "status",
+              "value": "={{ $json.status }}",
+              "type": "string"
+            },
+            {
+              "id": "39f36003-f179-5c10-8fb0-9c38d1d0fee2",
+              "name": "answer",
+              "value": "={{ $json.answer }}",
+              "type": "string"
+            },
+            {
+              "id": "9c0dab73-08b6-577b-8b92-cd9282a3a06f",
+              "name": "reviewer",
+              "value": "={{ $json.reviewer || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "c492de5a-11a2-59d0-ad56-63eb97ac61ca",
+              "name": "revisions",
+              "value": "={{ $json.revision_count || 0 }}",
+              "type": "number"
+            },
+            {
+              "id": "74c3981b-eccf-5996-8aa8-163a46cfe832",
+              "name": "violations",
+              "value": "={{ ($json.compliance?.checks ?? []).filter(c => c.status === 'violation').length }}",
+              "type": "number"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Trip request form": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Log in as employee",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log in as employee": {
+      "main": [
+        [
+          {
+            "node": "Plan trip and check policy",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Plan trip and check policy": {
+      "main": [
+        [
+          {
+            "node": "Manager decision needed?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Manager decision needed?": {
+      "main": [
+        [
+          {
+            "node": "Write manager email",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Final answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write manager email": {
+      "main": [
+        [
+          {
+            "node": "Ask manager and wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask manager and wait": {
+      "main": [
+        [
+          {
+            "node": "Log in as manager",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log in as manager": {
+      "main": [
+        [
+          {
+            "node": "Send decision to app",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send decision to app": {
+      "main": [
+        [
+          {
+            "node": "New version to review?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New version to review?": {
+      "main": [
+        [
+          {
+            "node": "Write manager email",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Final answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Final answer": {
+      "main": [
+        [
+          {
+            "node": "Email result to employee",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email result to employee": {
+      "main": [
+        [
+          {
+            "node": "Find or create trip log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find or create trip log": {
+      "main": [
+        [
+          {
+            "node": "Save trip to log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Europe/Berlin"
+  },
+  "active": false,
+  "pinData": {}
+}

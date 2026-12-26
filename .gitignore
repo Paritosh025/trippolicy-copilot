@@ -29,3 +29,10 @@ node_modules/
 neon.ts
 package.json
 package-lock.json
+
+# local n8n: data (includes its encryption key), logs
+n8n/.data/
+n8n/logs/
+
+# n8n: keep its package.json (the root rule above ignores package.json)
+!n8n/package.json

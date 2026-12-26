@@ -20,3 +20,6 @@ node_modules/
 neon.ts
 package.json
 package-lock.json
+
+# local n8n setup, not part of the app image
+n8n/

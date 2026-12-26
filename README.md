@@ -125,6 +125,16 @@ The dev login exists only when `APP_ENV=development`.
 
 Generate a JWT secret with `python -c "import secrets; print(secrets.token_urlsafe(48))"`.
 
+## Trip approval by email (n8n)
+
+An optional n8n workflow runs the approval step by email, using only the app's REST API (the app itself is unchanged):
+an employee fills in a form, TripPolicy plans the trip and checks the policy, the manager gets every violation with its
+clause by email and approves or asks for changes (a change request loops back for a new version), and the result is
+emailed to the employee and saved in an n8n table as an audit log. It runs locally with a test inbox; setup and limits
+are in [n8n/README.md](n8n/README.md).
+
+![The n8n approval workflow](n8n/workflow.png)
+
 ## Security model
 
 - **Prompt injection:** a normalising regex screen (catches spaced letters, leetspeak, German/Spanish/French
@@ -193,6 +203,7 @@ agents/     supervisor, specialists, corrective-RAG policy subgraph, shared stat
 core/       config, LLM wrapper, telemetry, audit store, auth, guardrails, cache, voice
 rag/        ingestion + clause chunking, embeddings, vector store, reranker, web-evidence filter
 eval/       eval sets, benchmarks and their saved results
+n8n/        optional email approval workflow (n8n) with a local test setup
 tests/      offline test suite with a scripted fake LLM and fake tools
 backend.py  graph assembly, runtime, run/resume/stream
 app.py      FastAPI app
