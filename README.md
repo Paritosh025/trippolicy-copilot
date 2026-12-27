@@ -8,12 +8,8 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.136-009688?logo=fastapi&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-3%20servers-6E56CF)
 
-<p align="center">
-  <a href="http://13.53.245.236:8001"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open%20app-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="Open the live demo"></a>
-</p>
-
-> Deployed on **AWS EC2** by GitHub Actions on every push to `main` (tests → Amazon ECR → EC2). The server is IP-restricted and started
-> on demand, so the demo may be offline; a live walkthrough is available on request.
+> Deployed on **AWS EC2** by GitHub Actions on every push to `main` (tests → Amazon ECR → EC2). The server is private (IP-restricted),
+> so there is no public demo link; a live walkthrough is available on request.
 
 ## The problem
 
