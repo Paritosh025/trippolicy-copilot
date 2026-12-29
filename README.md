@@ -68,7 +68,7 @@ Policy questions ("Can I fly business to Singapore?") skip the trip agents and g
 | LLMs | `gpt-4.1-mini` for reasoning and short calls (`gpt-4.1-nano` was retired by OpenAI; a fallback switches models on a 404); Whisper + TTS for voice |
 | API | FastAPI with SSE token streaming, JWT roles (employee / manager / admin), rate limiting, request ids |
 | Observability | per-node latency, LLM calls, tokens and USD cost; JSON logs; SQLite audit trail; `/api/metrics` |
-| Quality gates | 61 offline tests, guardrail red-team gate, retrieval and grader evals, gitleaks, Docker smoke test in CI |
+| Quality gates | 68 offline tests, guardrail red-team gate, retrieval and grader evals, gitleaks, Docker smoke test in CI |
 
 ## Measured results
 
@@ -149,7 +149,7 @@ are in [n8n/README.md](n8n/README.md).
 Offline (no keys, runs in CI):
 
 ```bash
-.venv/bin/pytest -q                              # 61 tests: graph, RAG, rules, API, auth, guardrails
+.venv/bin/pytest -q                              # 68 tests: graph, RAG, rules, API, auth, guardrails, n8n workflow
 .venv/bin/python eval/run_guardrail_eval.py      # red-team set + unseen holdout
 .venv/bin/python eval/run_retrieval_eval.py      # chunking x embedder x reranker ablation
 .venv/bin/python eval/calibrate_grader.py        # threshold search on odd ids, report on even ids
